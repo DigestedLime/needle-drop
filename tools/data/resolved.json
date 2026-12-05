@@ -1,13 +1,4 @@
 {
- "Rock Around the Clock|Bill Haley & His Comets": {
-  "title": "Rock Around the Clock",
-  "artist": "Bill Haley & His Comets",
-  "year": 1954,
-  "trackId": 6783431716,
-  "itunes_year": 1955,
-  "track": "Rock Around the Clock",
-  "album": "100 Years of Bill Haley"
- },
  "Tutti Frutti|Little Richard": {
   "title": "Tutti Frutti",
   "artist": "Little Richard",
@@ -35,15 +26,6 @@
   "track": "Blue Suede Shoes",
   "album": "Blue Suede Shoes / Honey Don't - Single"
  },
- "Heartbreak Hotel|Elvis Presley": {
-  "title": "Heartbreak Hotel",
-  "artist": "Elvis Presley",
-  "year": 1956,
-  "trackId": 304824108,
-  "itunes_year": 1932,
-  "track": "Heartbreak Hotel",
-  "album": "The Sentimental Gentleman of Swing"
- },
  "Jailhouse Rock|Elvis Presley": {
   "title": "Jailhouse Rock",
   "artist": "Elvis Presley",
@@ -61,24 +43,6 @@
   "itunes_year": 1957,
   "track": "Great Balls Of Fire",
   "album": "Jerry Lee's Greatest"
- },
- "Peggy Sue|Buddy Holly": {
-  "title": "Peggy Sue",
-  "artist": "Buddy Holly",
-  "year": 1957,
-  "trackId": 1434879247,
-  "itunes_year": 1958,
-  "track": "Peggy Sue",
-  "album": "20th Century Masters - The Millennium Collection: The Best of Buddy Holly"
- },
- "Johnny B. Goode|Chuck Berry": {
-  "title": "Johnny B. Goode",
-  "artist": "Chuck Berry",
-  "year": 1958,
-  "trackId": 1452976390,
-  "itunes_year": 1955,
-  "track": "Johnny B. Goode",
-  "album": "Chess Pieces: The Very Best of Chess Records"
  },
  "Summertime Blues|Eddie Cochran": {
   "title": "Summertime Blues",
@@ -161,12 +125,6 @@
   "track": "Hey Jude",
   "album": "The Beatles 1967-1970 (The Blue Album)"
  },
- "Come Together|The Beatles": {
-  "title": "Come Together",
-  "artist": "The Beatles",
-  "year": 1969,
-  "trackId": null
- },
  "Here Comes the Sun|The Beatles": {
   "title": "Here Comes the Sun",
   "artist": "The Beatles",
@@ -184,15 +142,6 @@
   "itunes_year": 1970,
   "track": "Let It Be",
   "album": "Let It Be"
- },
- "House of the Rising Sun|The Animals": {
-  "title": "House of the Rising Sun",
-  "artist": "The Animals",
-  "year": 1964,
-  "trackId": 1440743961,
-  "itunes_year": 1963,
-  "track": "House of the Rising Sun",
-  "album": "Retrospective"
  },
  "You Really Got Me|The Kinks": {
   "title": "You Really Got Me",
@@ -229,24 +178,6 @@
   "itunes_year": 1965,
   "track": "(I Can't Get No) Satisfaction",
   "album": "Out of Our Heads"
- },
- "Paint It Black|The Rolling Stones": {
-  "title": "Paint It Black",
-  "artist": "The Rolling Stones",
-  "year": 1966,
-  "trackId": 1440760095,
-  "itunes_year": 1964,
-  "track": "Paint It Black",
-  "album": "The Rolling Stones Singles Collection: The London Years"
- },
- "Jumpin' Jack Flash|The Rolling Stones": {
-  "title": "Jumpin' Jack Flash",
-  "artist": "The Rolling Stones",
-  "year": 1968,
-  "trackId": 1440760492,
-  "itunes_year": 1966,
-  "track": "Jumpin' Jack Flash (Mono Version)",
-  "album": "The Rolling Stones Singles Collection: The London Years"
  },
  "Sympathy for the Devil|The Rolling Stones": {
   "title": "Sympathy for the Devil",
@@ -401,24 +332,6 @@
   "track": "Riders on the Storm",
   "album": "The Very Best of the Doors"
  },
- "White Rabbit|Jefferson Airplane": {
-  "title": "White Rabbit",
-  "artist": "Jefferson Airplane",
-  "year": 1967,
-  "trackId": 394580478,
-  "itunes_year": 1966,
-  "track": "White Rabbit",
-  "album": "Cleared For Take-Off"
- },
- "Somebody to Love|Jefferson Airplane": {
-  "title": "Somebody to Love",
-  "artist": "Jefferson Airplane",
-  "year": 1967,
-  "trackId": 602000953,
-  "itunes_year": 1943,
-  "track": "Somebody To Love",
-  "album": "Your Birthday Present - Jefferson Airplane & Guests"
- },
  "Purple Haze|Jimi Hendrix": {
   "title": "Purple Haze",
   "artist": "Jimi Hendrix",
@@ -482,15 +395,6 @@
   "track": "Born To Be Wild",
   "album": "Easy Rider (Music From the Soundtrack)"
  },
- "Fortunate Son|Creedence Clearwater Revival": {
-  "title": "Fortunate Son",
-  "artist": "Creedence Clearwater Revival",
-  "year": 1969,
-  "trackId": 1440950725,
-  "itunes_year": 1968,
-  "track": "Fortunate Son",
-  "album": "Willy and the Poor Boys"
- },
  "Bad Moon Rising|Creedence Clearwater Revival": {
   "title": "Bad Moon Rising",
   "artist": "Creedence Clearwater Revival",
@@ -499,15 +403,6 @@
   "itunes_year": 1969,
   "track": "Bad Moon Rising",
   "album": "Green River"
- },
- "Proud Mary|Creedence Clearwater Revival": {
-  "title": "Proud Mary",
-  "artist": "Creedence Clearwater Revival",
-  "year": 1969,
-  "trackId": 1472518213,
-  "itunes_year": 1968,
-  "track": "Proud Mary",
-  "album": "The Complete Collection (Digital Box) [iTunes]"
  },
  "Whole Lotta Love|Led Zeppelin": {
   "title": "Whole Lotta Love",
@@ -598,15 +493,6 @@
   "itunes_year": 1974,
   "track": "Rebel Rebel",
   "album": "Diamond Dogs (2016 Remaster)"
- },
- "\"Heroes\"|David Bowie": {
-  "title": "\"Heroes\"",
-  "artist": "David Bowie",
-  "year": 1977,
-  "trackId": 697240918,
-  "itunes_year": 1975,
-  "track": "Heroes (Single Version)",
-  "album": "Changesbowie"
  },
  "Paranoid|Black Sabbath": {
   "title": "Paranoid",
@@ -905,15 +791,6 @@
   "track": "Dreams",
   "album": "Rumours"
  },
- "The Chain|Fleetwood Mac": {
-  "title": "The Chain",
-  "artist": "Fleetwood Mac",
-  "year": 1977,
-  "trackId": 1792535570,
-  "itunes_year": 1974,
-  "track": "The Chain (2004 Remaster)",
-  "album": "Fleetwood Mac 1975 to 1987"
- },
  "Gloria|Patti Smith": {
   "title": "Gloria",
   "artist": "Patti Smith",
@@ -922,24 +799,6 @@
   "itunes_year": 1975,
   "track": "Gloria",
   "album": "Land (1975-2002)"
- },
- "More Than a Feeling|Boston": {
-  "title": "More Than a Feeling",
-  "artist": "Boston",
-  "year": 1976,
-  "trackId": 155679735,
-  "itunes_year": 1966,
-  "track": "More Than a Feeling",
-  "album": "Rock: The Train Kept a Rollin'"
- },
- "Carry On Wayward Son|Kansas": {
-  "title": "Carry On Wayward Son",
-  "artist": "Kansas",
-  "year": 1976,
-  "trackId": 155679734,
-  "itunes_year": 1966,
-  "track": "Carry On Wayward Son",
-  "album": "Rock: The Train Kept a Rollin'"
  },
  "Don't Fear the Reaper|Blue Öyster Cult": {
   "title": "Don't Fear the Reaper",
@@ -977,15 +836,6 @@
   "track": "Blitzkrieg Bop",
   "album": "Ramones"
  },
- "Anarchy in the U.K.|Sex Pistols": {
-  "title": "Anarchy in the U.K.",
-  "artist": "Sex Pistols",
-  "year": 1976,
-  "trackId": 266317279,
-  "itunes_year": 1977,
-  "track": "Anarchy In the U.K.",
-  "album": "Never Mind the Bollocks, Here's the Sex Pistols"
- },
  "God Save the Queen|Sex Pistols": {
   "title": "God Save the Queen",
   "artist": "Sex Pistols",
@@ -994,15 +844,6 @@
   "itunes_year": 1977,
   "track": "God Save the Queen",
   "album": "Never Mind the Bollocks, Here's the Sex Pistols"
- },
- "Barracuda|Heart": {
-  "title": "Barracuda",
-  "artist": "Heart",
-  "year": 1977,
-  "trackId": 155679765,
-  "itunes_year": 1966,
-  "track": "Barracuda",
-  "album": "Rock: The Train Kept a Rollin'"
  },
  "Alone|Heart": {
   "title": "Alone",
@@ -1039,5 +880,2942 @@
   "itunes_year": 1977,
   "track": "The Passenger",
   "album": "Lust For Life"
+ },
+ "Psycho Killer|Talking Heads": {
+  "title": "Psycho Killer",
+  "artist": "Talking Heads",
+  "year": 1977,
+  "trackId": 20833655,
+  "itunes_year": 1977,
+  "track": "Psycho Killer",
+  "album": "The Best of Talking Heads (Remastered)"
+ },
+ "Once in a Lifetime|Talking Heads": {
+  "title": "Once in a Lifetime",
+  "artist": "Talking Heads",
+  "year": 1980,
+  "trackId": 124921347,
+  "itunes_year": 1980,
+  "track": "Once In a Lifetime",
+  "album": "Remain In Light (Deluxe Version)"
+ },
+ "Burning Down the House|Talking Heads": {
+  "title": "Burning Down the House",
+  "artist": "Talking Heads",
+  "year": 1983,
+  "trackId": 1259906854,
+  "itunes_year": 1983,
+  "track": "Burning Down the House (Remastered)",
+  "album": "Once In a Lifetime: The Talking Heads Box (Remastered)"
+ },
+ "Marquee Moon|Television": {
+  "title": "Marquee Moon",
+  "artist": "Television",
+  "year": 1977,
+  "trackId": 1049069476,
+  "itunes_year": 1977,
+  "track": "Marquee Moon",
+  "album": "Marquee Moon"
+ },
+ "Baker Street|Gerry Rafferty": {
+  "title": "Baker Street",
+  "artist": "Gerry Rafferty",
+  "year": 1978,
+  "trackId": 693606496,
+  "itunes_year": 1978,
+  "track": "Baker Street",
+  "album": "City to City"
+ },
+ "Hold the Line|Toto": {
+  "title": "Hold the Line",
+  "artist": "Toto",
+  "year": 1978,
+  "trackId": 1461528609,
+  "itunes_year": 1978,
+  "track": "Hold the Line",
+  "album": "NOW That's What I Call Classic Rock Hits (Deluxe Edition)"
+ },
+ "Africa|Toto": {
+  "title": "Africa",
+  "artist": "Toto",
+  "year": 1982,
+  "trackId": 1719205663,
+  "itunes_year": 1982,
+  "track": "Africa",
+  "album": "Soft Rock 80's"
+ },
+ "Just What I Needed|The Cars": {
+  "title": "Just What I Needed",
+  "artist": "The Cars",
+  "year": 1978,
+  "trackId": 1220439841,
+  "itunes_year": 1978,
+  "track": "Just What I Needed",
+  "album": "American Rock"
+ },
+ "Heart of Glass|Blondie": {
+  "title": "Heart of Glass",
+  "artist": "Blondie",
+  "year": 1978,
+  "trackId": 723845941,
+  "itunes_year": 1978,
+  "track": "Heart of Glass (2002 Remaster)",
+  "album": "Greatest Hits"
+ },
+ "Call Me|Blondie": {
+  "title": "Call Me",
+  "artist": "Blondie",
+  "year": 1980,
+  "trackId": 1877197133,
+  "itunes_year": 1980,
+  "track": "Call Me (Remastered 2002)",
+  "album": "Greatest Hits"
+ },
+ "Roxanne|The Police": {
+  "title": "Roxanne",
+  "artist": "The Police",
+  "year": 1978,
+  "trackId": 1440797616,
+  "itunes_year": 1978,
+  "track": "Roxanne (Remastered 2003)",
+  "album": "Outlandos D'Amour (Remastered 2003)"
+ },
+ "Message in a Bottle|The Police": {
+  "title": "Message in a Bottle",
+  "artist": "The Police",
+  "year": 1979,
+  "trackId": 1440744163,
+  "itunes_year": 1979,
+  "track": "Message In A Bottle (Remastered 2003)",
+  "album": "Reggatta De Blanc (Remastered 2003)"
+ },
+ "Every Breath You Take|The Police": {
+  "title": "Every Breath You Take",
+  "artist": "The Police",
+  "year": 1983,
+  "trackId": 1440882897,
+  "itunes_year": 1983,
+  "track": "Every Breath You Take",
+  "album": "The Very Best of Sting & The Police"
+ },
+ "Ever Fallen in Love (With Someone You Shouldn't've)|Buzzcocks": {
+  "title": "Ever Fallen in Love (With Someone You Shouldn't've)",
+  "artist": "Buzzcocks",
+  "year": 1978,
+  "trackId": 1282094705,
+  "itunes_year": 1978,
+  "track": "Ever Fallen in Love (With Someone You Shouldn't've?) [1996 Remastered Version]",
+  "album": "Love Bites (Special Edition)"
+ },
+ "Sultans of Swing|Dire Straits": {
+  "title": "Sultans of Swing",
+  "artist": "Dire Straits",
+  "year": 1978,
+  "trackId": 89342340,
+  "itunes_year": 1978,
+  "track": "Sultans of Swing",
+  "album": "Private Investigations: The Best of Dire Straits & Mark Knopfler"
+ },
+ "Money for Nothing|Dire Straits": {
+  "title": "Money for Nothing",
+  "artist": "Dire Straits",
+  "year": 1985,
+  "trackId": 1813832413,
+  "itunes_year": 1985,
+  "track": "Money for Nothing",
+  "album": "Brothers in Arms (40th Anniversary)"
+ },
+ "My Sharona|The Knack": {
+  "title": "My Sharona",
+  "artist": "The Knack",
+  "year": 1979,
+  "trackId": 716268684,
+  "itunes_year": 1979,
+  "track": "My Sharona",
+  "album": "Get the Knack"
+ },
+ "London Calling|The Clash": {
+  "title": "London Calling",
+  "artist": "The Clash",
+  "year": 1979,
+  "trackId": 684811768,
+  "itunes_year": 1979,
+  "track": "London Calling",
+  "album": "London Calling"
+ },
+ "Should I Stay or Should I Go|The Clash": {
+  "title": "Should I Stay or Should I Go",
+  "artist": "The Clash",
+  "year": 1982,
+  "trackId": 685585941,
+  "itunes_year": 1982,
+  "track": "Should I Stay or Should I Go",
+  "album": "Combat Rock"
+ },
+ "Rock the Casbah|The Clash": {
+  "title": "Rock the Casbah",
+  "artist": "The Clash",
+  "year": 1982,
+  "trackId": 685585942,
+  "itunes_year": 1982,
+  "track": "Rock the Casbah",
+  "album": "Combat Rock"
+ },
+ "Highway to Hell|AC/DC": {
+  "title": "Highway to Hell",
+  "artist": "AC/DC",
+  "year": 1979,
+  "trackId": 574044008,
+  "itunes_year": 1979,
+  "track": "Highway to Hell",
+  "album": "Highway to Hell"
+ },
+ "Back in Black|AC/DC": {
+  "title": "Back in Black",
+  "artist": "AC/DC",
+  "year": 1980,
+  "trackId": 574050602,
+  "itunes_year": 1980,
+  "track": "Back In Black",
+  "album": "Back In Black"
+ },
+ "You Shook Me All Night Long|AC/DC": {
+  "title": "You Shook Me All Night Long",
+  "artist": "AC/DC",
+  "year": 1980,
+  "trackId": 576003085,
+  "itunes_year": 1980,
+  "track": "You Shook Me All Night Long",
+  "album": "Bonfire"
+ },
+ "Thunderstruck|AC/DC": {
+  "title": "Thunderstruck",
+  "artist": "AC/DC",
+  "year": 1990,
+  "trackId": 575998661,
+  "itunes_year": 1990,
+  "track": "Thunderstruck",
+  "album": "Iron Man 2"
+ },
+ "Hey Hey, My My (Into the Black)|Neil Young": {
+  "title": "Hey Hey, My My (Into the Black)",
+  "artist": "Neil Young",
+  "year": 1979,
+  "trackId": 1015767233,
+  "itunes_year": 1979,
+  "track": "Hey Hey, My My (Into the Black)",
+  "album": "Rust Never Sleeps"
+ },
+ "Rockin' in the Free World|Neil Young": {
+  "title": "Rockin' in the Free World",
+  "artist": "Neil Young",
+  "year": 1989,
+  "trackId": 320266889,
+  "itunes_year": 1989,
+  "track": "Rockin' In the Free World",
+  "album": "Freedom"
+ },
+ "Boys Don't Cry|The Cure": {
+  "title": "Boys Don't Cry",
+  "artist": "The Cure",
+  "year": 1979,
+  "trackId": 286659245,
+  "itunes_year": 1979,
+  "track": "Boys Don't Cry (Single Version)",
+  "album": "Three Imaginary Boys (Deluxe Edition)"
+ },
+ "Just Like Heaven|The Cure": {
+  "title": "Just Like Heaven",
+  "artist": "The Cure",
+  "year": 1987,
+  "trackId": 31739774,
+  "itunes_year": 1987,
+  "track": "Just Like Heaven",
+  "album": "Kiss Me, Kiss Me, Kiss Me"
+ },
+ "Lovesong|The Cure": {
+  "title": "Lovesong",
+  "artist": "The Cure",
+  "year": 1989,
+  "trackId": 398314738,
+  "itunes_year": 1989,
+  "track": "Lovesong",
+  "album": "Galore"
+ },
+ "Love Will Tear Us Apart|Joy Division": {
+  "title": "Love Will Tear Us Apart",
+  "artist": "Joy Division",
+  "year": 1980,
+  "trackId": 1511732885,
+  "itunes_year": 1980,
+  "track": "Love Will Tear Us Apart (2020 Remaster)",
+  "album": "Love Will Tear Us Apart (2020 Digital Remaster) - Single"
+ },
+ "Ace of Spades|Motörhead": {
+  "title": "Ace of Spades",
+  "artist": "Motörhead",
+  "year": 1980,
+  "trackId": 1439443121,
+  "itunes_year": 1980,
+  "track": "Ace of Spades",
+  "album": "Ace of Spades (Expanded Edition)"
+ },
+ "Crazy Train|Ozzy Osbourne": {
+  "title": "Crazy Train",
+  "artist": "Ozzy Osbourne",
+  "year": 1980,
+  "trackId": 1531535287,
+  "itunes_year": 1980,
+  "track": "Crazy Train",
+  "album": "Blizzard of Ozz (40th Anniversary Expanded Edition)"
+ },
+ "Don't Stop Believin'|Journey": {
+  "title": "Don't Stop Believin'",
+  "artist": "Journey",
+  "year": 1981,
+  "trackId": 169003415,
+  "itunes_year": 1981,
+  "track": "Don't Stop Believin' (2024 Remaster)",
+  "album": "Greatest Hits (2024 Remaster)"
+ },
+ "I Love Rock 'n' Roll|Joan Jett & the Blackhearts": {
+  "title": "I Love Rock 'n' Roll",
+  "artist": "Joan Jett & the Blackhearts",
+  "year": 1981,
+  "trackId": 1881685586,
+  "itunes_year": 1981,
+  "track": "I Love Rock 'N Roll",
+  "album": "I Love Rock 'N' Roll (Expanded Edition)"
+ },
+ "Jessie's Girl|Rick Springfield": {
+  "title": "Jessie's Girl",
+  "artist": "Rick Springfield",
+  "year": 1981,
+  "trackId": 271905709,
+  "itunes_year": 1981,
+  "track": "Jessie's Girl",
+  "album": "Rick Springfield: Greatest Hits"
+ },
+ "Run to the Hills|Iron Maiden": {
+  "title": "Run to the Hills",
+  "artist": "Iron Maiden",
+  "year": 1982,
+  "trackId": 1716093337,
+  "itunes_year": 1982,
+  "track": "Run to the Hills (2015 Remaster)",
+  "album": "Somewhere Back in Time - The Best of 1980-1989"
+ },
+ "White Wedding|Billy Idol": {
+  "title": "White Wedding",
+  "artist": "Billy Idol",
+  "year": 1982,
+  "trackId": 1767078753,
+  "itunes_year": 1982,
+  "track": "White Wedding (Pt. 1 / Remastered 2002)",
+  "album": "Idolize Yourself: The Very Best Of Billy Idol"
+ },
+ "Rebel Yell|Billy Idol": {
+  "title": "Rebel Yell",
+  "artist": "Billy Idol",
+  "year": 1983,
+  "trackId": 1440902023,
+  "itunes_year": 1983,
+  "track": "Rebel Yell",
+  "album": "Rebel Yell"
+ },
+ "Hungry Like the Wolf|Duran Duran": {
+  "title": "Hungry Like the Wolf",
+  "artist": "Duran Duran",
+  "year": 1982,
+  "trackId": 697011574,
+  "itunes_year": 1982,
+  "track": "Hungry Like the Wolf",
+  "album": "Decade"
+ },
+ "Blue Monday|New Order": {
+  "title": "Blue Monday",
+  "artist": "New Order",
+  "year": 1983,
+  "trackId": 439593497,
+  "itunes_year": 1983,
+  "track": "Blue Monday",
+  "album": "Total"
+ },
+ "This Charming Man|The Smiths": {
+  "title": "This Charming Man",
+  "artist": "The Smiths",
+  "year": 1983,
+  "trackId": 800217939,
+  "itunes_year": 1983,
+  "track": "This Charming Man",
+  "album": "The Sound of The Smiths (Deluxe Edition)"
+ },
+ "How Soon Is Now?|The Smiths": {
+  "title": "How Soon Is Now?",
+  "artist": "The Smiths",
+  "year": 1984,
+  "trackId": 375062161,
+  "itunes_year": 1984,
+  "track": "How Soon Is Now?",
+  "album": "The Wedding Singer (Music from the Motion Picture)"
+ },
+ "There Is a Light That Never Goes Out|The Smiths": {
+  "title": "There Is a Light That Never Goes Out",
+  "artist": "The Smiths",
+  "year": 1986,
+  "trackId": 800157892,
+  "itunes_year": 1986,
+  "track": "There Is a Light That Never Goes Out",
+  "album": "The Queen Is Dead"
+ },
+ "Sunday Bloody Sunday|U2": {
+  "title": "Sunday Bloody Sunday",
+  "artist": "U2",
+  "year": 1983,
+  "trackId": 1440746347,
+  "itunes_year": 1983,
+  "track": "Sunday Bloody Sunday",
+  "album": "War (Deluxe Edition)"
+ },
+ "Pride (In the Name of Love)|U2": {
+  "title": "Pride (In the Name of Love)",
+  "artist": "U2",
+  "year": 1984,
+  "trackId": 1443184298,
+  "itunes_year": 1984,
+  "track": "Pride (In the Name of Love)",
+  "album": "The Unforgettable Fire"
+ },
+ "With or Without You|U2": {
+  "title": "With or Without You",
+  "artist": "U2",
+  "year": 1987,
+  "trackId": 1440729860,
+  "itunes_year": 1987,
+  "track": "With or Without You",
+  "album": "U218 Singles (Deluxe Edition)"
+ },
+ "Where the Streets Have No Name|U2": {
+  "title": "Where the Streets Have No Name",
+  "artist": "U2",
+  "year": 1987,
+  "trackId": 1443155640,
+  "itunes_year": 1987,
+  "track": "Where the Streets Have No Name",
+  "album": "The Joshua Tree"
+ },
+ "I Still Haven't Found What I'm Looking For|U2": {
+  "title": "I Still Haven't Found What I'm Looking For",
+  "artist": "U2",
+  "year": 1987,
+  "trackId": 1440894773,
+  "itunes_year": 1987,
+  "track": "I Still Haven't Found What I'm Looking For",
+  "album": "The Best of 1980-1990"
+ },
+ "Panama|Van Halen": {
+  "title": "Panama",
+  "artist": "Van Halen",
+  "year": 1984,
+  "trackId": 976832496,
+  "itunes_year": 1984,
+  "track": "Panama",
+  "album": "1984"
+ },
+ "The Boys of Summer|Don Henley": {
+  "title": "The Boys of Summer",
+  "artist": "Don Henley",
+  "year": 1984,
+  "trackId": 1761230752,
+  "itunes_year": 1984,
+  "track": "The Boys Of Summer (Remastered 2024)",
+  "album": "Building The Perfect Beast (Remastered 2024)"
+ },
+ "Purple Rain|Prince": {
+  "title": "Purple Rain",
+  "artist": "Prince",
+  "year": 1984,
+  "trackId": 212975818,
+  "itunes_year": 1984,
+  "track": "Purple Rain",
+  "album": "The Hits/The B-Sides"
+ },
+ "We're Not Gonna Take It|Twisted Sister": {
+  "title": "We're Not Gonna Take It",
+  "artist": "Twisted Sister",
+  "year": 1984,
+  "trackId": 1788380899,
+  "itunes_year": 1984,
+  "track": "We're Not Gonna Take It",
+  "album": "Stay Hungry"
+ },
+ "Don't You (Forget About Me)|Simple Minds": {
+  "title": "Don't You (Forget About Me)",
+  "artist": "Simple Minds",
+  "year": 1985,
+  "trackId": 1443234020,
+  "itunes_year": 1985,
+  "track": "Don't You (Forget About Me)",
+  "album": "Once Upon a Time (Super Deluxe)"
+ },
+ "Everybody Wants to Rule the World|Tears for Fears": {
+  "title": "Everybody Wants to Rule the World",
+  "artist": "Tears for Fears",
+  "year": 1985,
+  "trackId": 1440826582,
+  "itunes_year": 1985,
+  "track": "Everybody Wants To Rule the World (Alternative Single Version)",
+  "album": "Songs From the Big Chair (Super Deluxe Version)"
+ },
+ "Running Up That Hill (A Deal with God)|Kate Bush": {
+  "title": "Running Up That Hill (A Deal with God)",
+  "artist": "Kate Bush",
+  "year": 1985,
+  "trackId": 1675560578,
+  "itunes_year": 1985,
+  "track": "Running Up That Hill (A Deal With God) [2018 Remaster]",
+  "album": "Hounds of Love (2018 Remaster)"
+ },
+ "Addicted to Love|Robert Palmer": {
+  "title": "Addicted to Love",
+  "artist": "Robert Palmer",
+  "year": 1985,
+  "trackId": 1646562078,
+  "itunes_year": 1985,
+  "track": "Addicted to Love",
+  "album": "Riptide (Deluxe Edition)"
+ },
+ "Livin' on a Prayer|Bon Jovi": {
+  "title": "Livin' on a Prayer",
+  "artist": "Bon Jovi",
+  "year": 1986,
+  "trackId": 1422955211,
+  "itunes_year": 1986,
+  "track": "Livin' On a Prayer",
+  "album": "Slippery When Wet"
+ },
+ "You Give Love a Bad Name|Bon Jovi": {
+  "title": "You Give Love a Bad Name",
+  "artist": "Bon Jovi",
+  "year": 1986,
+  "trackId": 1422954999,
+  "itunes_year": 1986,
+  "track": "You Give Love a Bad Name",
+  "album": "Slippery When Wet"
+ },
+ "Master of Puppets|Metallica": {
+  "title": "Master of Puppets",
+  "artist": "Metallica",
+  "year": 1986,
+  "trackId": 1275819949,
+  "itunes_year": 1986,
+  "track": "Master of Puppets (1985 from James' Riff Tapes)",
+  "album": "Master of Puppets (Deluxe Box Set)"
+ },
+ "One|Metallica": {
+  "title": "One",
+  "artist": "Metallica",
+  "year": 1988,
+  "trackId": 1433828082,
+  "itunes_year": 1988,
+  "track": "One",
+  "album": "...And Justice for All (Deluxe Box Set)"
+ },
+ "Enter Sandman|Metallica": {
+  "title": "Enter Sandman",
+  "artist": "Metallica",
+  "year": 1991,
+  "trackId": 1572051818,
+  "itunes_year": 1991,
+  "track": "Enter Sandman",
+  "album": "Metallica (Deluxe Box Set)"
+ },
+ "Nothing Else Matters|Metallica": {
+  "title": "Nothing Else Matters",
+  "artist": "Metallica",
+  "year": 1991,
+  "trackId": 1572046444,
+  "itunes_year": 1991,
+  "track": "Nothing Else Matters",
+  "album": "Metallica (Remastered)"
+ },
+ "Pour Some Sugar on Me|Def Leppard": {
+  "title": "Pour Some Sugar on Me",
+  "artist": "Def Leppard",
+  "year": 1987,
+  "trackId": 1438626355,
+  "itunes_year": 1987,
+  "track": "Pour Some Sugar On Me",
+  "album": "The Story So Far: The Best of Def Leppard (Deluxe Edition)"
+ },
+ "Welcome to the Jungle|Guns N' Roses": {
+  "title": "Welcome to the Jungle",
+  "artist": "Guns N' Roses",
+  "year": 1987,
+  "trackId": 1377826728,
+  "itunes_year": 1987,
+  "track": "Welcome To The Jungle",
+  "album": "Appetite for Destruction"
+ },
+ "Sweet Child O' Mine|Guns N' Roses": {
+  "title": "Sweet Child O' Mine",
+  "artist": "Guns N' Roses",
+  "year": 1987,
+  "trackId": 1377826892,
+  "itunes_year": 1987,
+  "track": "Sweet Child O' Mine",
+  "album": "Appetite for Destruction"
+ },
+ "Paradise City|Guns N' Roses": {
+  "title": "Paradise City",
+  "artist": "Guns N' Roses",
+  "year": 1987,
+  "trackId": 323716662,
+  "itunes_year": 1987,
+  "track": "Paradise City",
+  "album": "Can't Hardly Wait (Music from the Motion Picture)"
+ },
+ "November Rain|Guns N' Roses": {
+  "title": "November Rain",
+  "artist": "Guns N' Roses",
+  "year": 1991,
+  "trackId": 1440896193,
+  "itunes_year": 1991,
+  "track": "November Rain",
+  "album": "Use Your Illusion I"
+ },
+ "The One I Love|R.E.M.": {
+  "title": "The One I Love",
+  "artist": "R.E.M.",
+  "year": 1987,
+  "trackId": 723808938,
+  "itunes_year": 1987,
+  "track": "The One I Love",
+  "album": "Eponymous"
+ },
+ "It's the End of the World as We Know It (And I Feel Fine)|R.E.M.": {
+  "title": "It's the End of the World as We Know It (And I Feel Fine)",
+  "artist": "R.E.M.",
+  "year": 1987,
+  "trackId": 1440941988,
+  "itunes_year": 1987,
+  "track": "It's the End of the World As We Know It (And I Feel Fine)",
+  "album": "Part Lies, Part Heart, Part Truth, Part Garbage: 1982-2011"
+ },
+ "Losing My Religion|R.E.M.": {
+  "title": "Losing My Religion",
+  "artist": "R.E.M.",
+  "year": 1991,
+  "trackId": 1442996689,
+  "itunes_year": 1991,
+  "track": "Losing My Religion",
+  "album": "Out of Time (25th Anniversary Edition)"
+ },
+ "Everybody Hurts|R.E.M.": {
+  "title": "Everybody Hurts",
+  "artist": "R.E.M.",
+  "year": 1992,
+  "trackId": 1440949865,
+  "itunes_year": 1992,
+  "track": "Everybody Hurts",
+  "album": "Automatic For The People"
+ },
+ "Man on the Moon|R.E.M.": {
+  "title": "Man on the Moon",
+  "artist": "R.E.M.",
+  "year": 1992,
+  "trackId": 1422693800,
+  "itunes_year": 1992,
+  "track": "Man on the Moon",
+  "album": "In Time: The Best of R.E.M. 1988-2003"
+ },
+ "Under the Milky Way|The Church": {
+  "title": "Under the Milky Way",
+  "artist": "The Church",
+  "year": 1988,
+  "trackId": 303081981,
+  "itunes_year": 1988,
+  "track": "Under the Milky Way",
+  "album": "Starfish"
+ },
+ "Where Is My Mind?|Pixies": {
+  "title": "Where Is My Mind?",
+  "artist": "Pixies",
+  "year": 1988,
+  "trackId": 1027465608,
+  "itunes_year": 1988,
+  "track": "Where Is My Mind? (2007 Remaster)",
+  "album": "Surfer Rosa (2007 Remaster)"
+ },
+ "Debaser|Pixies": {
+  "title": "Debaser",
+  "artist": "Pixies",
+  "year": 1989,
+  "trackId": 7060439,
+  "itunes_year": 1989,
+  "track": "Debaser",
+  "album": "Doolittle"
+ },
+ "Here Comes Your Man|Pixies": {
+  "title": "Here Comes Your Man",
+  "artist": "Pixies",
+  "year": 1989,
+  "trackId": 7060447,
+  "itunes_year": 1989,
+  "track": "Here Comes Your Man",
+  "album": "Doolittle"
+ },
+ "Teen Age Riot|Sonic Youth": {
+  "title": "Teen Age Riot",
+  "artist": "Sonic Youth",
+  "year": 1988,
+  "trackId": 520335957,
+  "itunes_year": 1988,
+  "track": "Teen Age Riot",
+  "album": "Daydream Nation (Deluxe Edition)"
+ },
+ "Enjoy the Silence|Depeche Mode": {
+  "title": "Enjoy the Silence",
+  "artist": "Depeche Mode",
+  "year": 1990,
+  "trackId": 1612544004,
+  "itunes_year": 1990,
+  "track": "Enjoy the Silence",
+  "album": "Violator  The 12\" Singles"
+ },
+ "Would?|Alice in Chains": {
+  "title": "Would?",
+  "artist": "Alice in Chains",
+  "year": 1992,
+  "trackId": 155679896,
+  "itunes_year": 1992,
+  "track": "Would?",
+  "album": "Rock: The Train Kept a Rollin'"
+ },
+ "Come as You Are|Nirvana": {
+  "title": "Come as You Are",
+  "artist": "Nirvana",
+  "year": 1991,
+  "trackId": 1440783636,
+  "itunes_year": 1991,
+  "track": "Come As You Are",
+  "album": "Nevermind"
+ },
+ "Lithium|Nirvana": {
+  "title": "Lithium",
+  "artist": "Nirvana",
+  "year": 1991,
+  "trackId": 1440783764,
+  "itunes_year": 1991,
+  "track": "Lithium",
+  "album": "Nevermind"
+ },
+ "Heart-Shaped Box|Nirvana": {
+  "title": "Heart-Shaped Box",
+  "artist": "Nirvana",
+  "year": 1993,
+  "trackId": 1702925597,
+  "itunes_year": 1993,
+  "track": "Heart-Shaped Box (2023 Remaster)",
+  "album": "In Utero (30th Anniversary Super Deluxe)"
+ },
+ "Alive|Pearl Jam": {
+  "title": "Alive",
+  "artist": "Pearl Jam",
+  "year": 1991,
+  "trackId": 425465319,
+  "itunes_year": 1991,
+  "track": "Alive",
+  "album": "Ten"
+ },
+ "Even Flow|Pearl Jam": {
+  "title": "Even Flow",
+  "artist": "Pearl Jam",
+  "year": 1991,
+  "trackId": 730171946,
+  "itunes_year": 1991,
+  "track": "Even Flow",
+  "album": "Even Flow - Single"
+ },
+ "Black|Pearl Jam": {
+  "title": "Black",
+  "artist": "Pearl Jam",
+  "year": 1991,
+  "trackId": 425465351,
+  "itunes_year": 1991,
+  "track": "Black",
+  "album": "Ten"
+ },
+ "Under the Bridge|Red Hot Chili Peppers": {
+  "title": "Under the Bridge",
+  "artist": "Red Hot Chili Peppers",
+  "year": 1991,
+  "trackId": 948460560,
+  "itunes_year": 1991,
+  "track": "Under the Bridge",
+  "album": "Blood Sugar Sex Magik (Deluxe Edition)"
+ },
+ "Give It Away|Red Hot Chili Peppers": {
+  "title": "Give It Away",
+  "artist": "Red Hot Chili Peppers",
+  "year": 1991,
+  "trackId": 947701034,
+  "itunes_year": 1991,
+  "track": "Give It Away",
+  "album": "Greatest Hits"
+ },
+ "Scar Tissue|Red Hot Chili Peppers": {
+  "title": "Scar Tissue",
+  "artist": "Red Hot Chili Peppers",
+  "year": 1999,
+  "trackId": 945575409,
+  "itunes_year": 1999,
+  "track": "Scar Tissue",
+  "album": "Californication (Remastered)"
+ },
+ "Otherside|Red Hot Chili Peppers": {
+  "title": "Otherside",
+  "artist": "Red Hot Chili Peppers",
+  "year": 1999,
+  "trackId": 948446133,
+  "itunes_year": 1999,
+  "track": "Otherside",
+  "album": "Californication (Deluxe Edition)"
+ },
+ "Californication|Red Hot Chili Peppers": {
+  "title": "Californication",
+  "artist": "Red Hot Chili Peppers",
+  "year": 1999,
+  "trackId": 945575413,
+  "itunes_year": 1999,
+  "track": "Californication",
+  "album": "Californication (Remastered)"
+ },
+ "Can't Stop|Red Hot Chili Peppers": {
+  "title": "Can't Stop",
+  "artist": "Red Hot Chili Peppers",
+  "year": 2002,
+  "trackId": 948438478,
+  "itunes_year": 2002,
+  "track": "Can't Stop",
+  "album": "By the Way (Deluxe Edition)"
+ },
+ "Only Shallow|My Bloody Valentine": {
+  "title": "Only Shallow",
+  "artist": "My Bloody Valentine",
+  "year": 1991,
+  "trackId": 1556921231,
+  "itunes_year": 1991,
+  "track": "only shallow",
+  "album": "loveless"
+ },
+ "Two Princes|Spin Doctors": {
+  "title": "Two Princes",
+  "artist": "Spin Doctors",
+  "year": 1991,
+  "trackId": 169628364,
+  "itunes_year": 1991,
+  "track": "Two Princes",
+  "album": "Pocket Full of Kryptonite"
+ },
+ "Plush|Stone Temple Pilots": {
+  "title": "Plush",
+  "artist": "Stone Temple Pilots",
+  "year": 1992,
+  "trackId": 1263219812,
+  "itunes_year": 1992,
+  "track": "Plush",
+  "album": "Core (Super Deluxe Edition)"
+ },
+ "Interstate Love Song|Stone Temple Pilots": {
+  "title": "Interstate Love Song",
+  "artist": "Stone Temple Pilots",
+  "year": 1994,
+  "trackId": 1466652605,
+  "itunes_year": 1994,
+  "track": "Interstate Love Song",
+  "album": "Purple (Super Deluxe Edition) [2019 Remaster]"
+ },
+ "Fake Plastic Trees|Radiohead": {
+  "title": "Fake Plastic Trees",
+  "artist": "Radiohead",
+  "year": 1995,
+  "trackId": 1097862845,
+  "itunes_year": 1995,
+  "track": "Fake Plastic Trees",
+  "album": "The Bends"
+ },
+ "High and Dry|Radiohead": {
+  "title": "High and Dry",
+  "artist": "Radiohead",
+  "year": 1995,
+  "trackId": 1097862833,
+  "itunes_year": 1995,
+  "track": "High and Dry",
+  "album": "The Bends"
+ },
+ "Paranoid Android|Radiohead": {
+  "title": "Paranoid Android",
+  "artist": "Radiohead",
+  "year": 1997,
+  "trackId": 1097861770,
+  "itunes_year": 1997,
+  "track": "Paranoid Android",
+  "album": "OK Computer"
+ },
+ "Karma Police|Radiohead": {
+  "title": "Karma Police",
+  "artist": "Radiohead",
+  "year": 1997,
+  "trackId": 1097861836,
+  "itunes_year": 1997,
+  "track": "Karma Police",
+  "album": "OK Computer"
+ },
+ "No Surprises|Radiohead": {
+  "title": "No Surprises",
+  "artist": "Radiohead",
+  "year": 1997,
+  "trackId": 1097861842,
+  "itunes_year": 1997,
+  "track": "No Surprises",
+  "album": "OK Computer"
+ },
+ "Cannonball|The Breeders": {
+  "title": "Cannonball",
+  "artist": "The Breeders",
+  "year": 1993,
+  "trackId": 1251496094,
+  "itunes_year": 1993,
+  "track": "Cannonball",
+  "album": "Last Splash"
+ },
+ "Fade Into You|Mazzy Star": {
+  "title": "Fade Into You",
+  "artist": "Mazzy Star",
+  "year": 1993,
+  "trackId": 1440848810,
+  "itunes_year": 1993,
+  "track": "Fade into You",
+  "album": "So Tonight That I Might See"
+ },
+ "Zombie|The Cranberries": {
+  "title": "Zombie",
+  "artist": "The Cranberries",
+  "year": 1994,
+  "trackId": 1440735264,
+  "itunes_year": 1994,
+  "track": "Zombie",
+  "album": "Stars: The Best Of The Cranberries 1992-2002"
+ },
+ "Mr. Jones|Counting Crows": {
+  "title": "Mr. Jones",
+  "artist": "Counting Crows",
+  "year": 1993,
+  "trackId": 1442449547,
+  "itunes_year": 1993,
+  "track": "Mr. Jones",
+  "album": "August and Everything After"
+ },
+ "Loser|Beck": {
+  "title": "Loser",
+  "artist": "Beck",
+  "year": 1993,
+  "trackId": 1440636710,
+  "itunes_year": 1993,
+  "track": "Loser",
+  "album": "Mellow Gold"
+ },
+ "Where It's At|Beck": {
+  "title": "Where It's At",
+  "artist": "Beck",
+  "year": 1996,
+  "trackId": 1772143152,
+  "itunes_year": 1996,
+  "track": "Where It's At",
+  "album": "Where It's At - EP"
+ },
+ "Today|The Smashing Pumpkins": {
+  "title": "Today",
+  "artist": "The Smashing Pumpkins",
+  "year": 1993,
+  "trackId": 712732583,
+  "itunes_year": 1993,
+  "track": "Today",
+  "album": "Rotten Apples: Greatest Hits"
+ },
+ "Bullet with Butterfly Wings|The Smashing Pumpkins": {
+  "title": "Bullet with Butterfly Wings",
+  "artist": "The Smashing Pumpkins",
+  "year": 1995,
+  "trackId": 1841436656,
+  "itunes_year": 1995,
+  "track": "Bullet With Butterfly Wings (Remastered 2012)",
+  "album": "Mellon Collie And The Infinite Sadness (30th Anniversary Edition)"
+ },
+ "1979|The Smashing Pumpkins": {
+  "title": "1979",
+  "artist": "The Smashing Pumpkins",
+  "year": 1995,
+  "trackId": 712732634,
+  "itunes_year": 1995,
+  "track": "1979",
+  "album": "Rotten Apples: Greatest Hits"
+ },
+ "Tonight, Tonight|The Smashing Pumpkins": {
+  "title": "Tonight, Tonight",
+  "artist": "The Smashing Pumpkins",
+  "year": 1995,
+  "trackId": 1841436652,
+  "itunes_year": 1995,
+  "track": "Tonight, Tonight (Remastered 2012)",
+  "album": "Mellon Collie And The Infinite Sadness (30th Anniversary Edition)"
+ },
+ "Black Hole Sun|Soundgarden": {
+  "title": "Black Hole Sun",
+  "artist": "Soundgarden",
+  "year": 1994,
+  "trackId": 1443211417,
+  "itunes_year": 1994,
+  "track": "Black Hole Sun",
+  "album": "A-Sides"
+ },
+ "Basket Case|Green Day": {
+  "title": "Basket Case",
+  "artist": "Green Day",
+  "year": 1994,
+  "trackId": 1160990873,
+  "itunes_year": 1994,
+  "track": "Basket Case",
+  "album": "International Superhits!"
+ },
+ "When I Come Around|Green Day": {
+  "title": "When I Come Around",
+  "artist": "Green Day",
+  "year": 1994,
+  "trackId": 1160082350,
+  "itunes_year": 1994,
+  "track": "When I Come Around",
+  "album": "Dookie"
+ },
+ "Self Esteem|The Offspring": {
+  "title": "Self Esteem",
+  "artist": "The Offspring",
+  "year": 1994,
+  "trackId": 1485034811,
+  "itunes_year": 1994,
+  "track": "Self Esteem",
+  "album": "Smash"
+ },
+ "Pretty Fly (For a White Guy)|The Offspring": {
+  "title": "Pretty Fly (For a White Guy)",
+  "artist": "The Offspring",
+  "year": 1998,
+  "trackId": 1440881518,
+  "itunes_year": 1998,
+  "track": "Pretty Fly (For a White Guy)",
+  "album": "Americana"
+ },
+ "Buddy Holly|Weezer": {
+  "title": "Buddy Holly",
+  "artist": "Weezer",
+  "year": 1994,
+  "trackId": 1440798133,
+  "itunes_year": 1994,
+  "track": "Buddy Holly",
+  "album": "Blue / Green / Red"
+ },
+ "Say It Ain't So|Weezer": {
+  "title": "Say It Ain't So",
+  "artist": "Weezer",
+  "year": 1994,
+  "trackId": 1890580963,
+  "itunes_year": 1994,
+  "track": "Say It Ain't So (2024 Remaster)",
+  "album": "Weezer (2024 Remaster)"
+ },
+ "Hash Pipe|Weezer": {
+  "title": "Hash Pipe",
+  "artist": "Weezer",
+  "year": 2001,
+  "trackId": 1440798158,
+  "itunes_year": 2001,
+  "track": "Hash Pipe",
+  "album": "Blue / Green / Red"
+ },
+ "Wonderwall|Oasis": {
+  "title": "Wonderwall",
+  "artist": "Oasis",
+  "year": 1995,
+  "trackId": 1517447333,
+  "itunes_year": 1995,
+  "track": "Wonderwall",
+  "album": "(What's the Story) Morning Glory?"
+ },
+ "Don't Look Back in Anger|Oasis": {
+  "title": "Don't Look Back in Anger",
+  "artist": "Oasis",
+  "year": 1995,
+  "trackId": 537715387,
+  "itunes_year": 1995,
+  "track": "Don't Look Back in Anger",
+  "album": "Time Flies...1994-2009"
+ },
+ "Champagne Supernova|Oasis": {
+  "title": "Champagne Supernova",
+  "artist": "Oasis",
+  "year": 1995,
+  "trackId": 1517447869,
+  "itunes_year": 1995,
+  "track": "Champagne Supernova",
+  "album": "(What's the Story) Morning Glory?"
+ },
+ "Parklife|Blur": {
+  "title": "Parklife",
+  "artist": "Blur",
+  "year": 1994,
+  "trackId": 699665745,
+  "itunes_year": 1994,
+  "track": "Parklife",
+  "album": "Parklife"
+ },
+ "Song 2|Blur": {
+  "title": "Song 2",
+  "artist": "Blur",
+  "year": 1997,
+  "trackId": 726416473,
+  "itunes_year": 1997,
+  "track": "Song 2 (2012 Remaster)",
+  "album": "Blur"
+ },
+ "Common People|Pulp": {
+  "title": "Common People",
+  "artist": "Pulp",
+  "year": 1995,
+  "trackId": 1440767243,
+  "itunes_year": 1995,
+  "track": "Common People",
+  "album": "Hits"
+ },
+ "Gold Soundz|Pavement": {
+  "title": "Gold Soundz",
+  "artist": "Pavement",
+  "year": 1994,
+  "trackId": 1589144223,
+  "itunes_year": 1994,
+  "track": "Gold Soundz",
+  "album": "Crooked Rain, Crooked Rain: LA's Desert Origins"
+ },
+ "Cut Your Hair|Pavement": {
+  "title": "Cut Your Hair",
+  "artist": "Pavement",
+  "year": 1994,
+  "trackId": 1589188119,
+  "itunes_year": 1994,
+  "track": "Cut Your Hair",
+  "album": "Crooked Rain, Crooked Rain"
+ },
+ "Seether|Veruca Salt": {
+  "title": "Seether",
+  "artist": "Veruca Salt",
+  "year": 1994,
+  "trackId": 1440905717,
+  "itunes_year": 1994,
+  "track": "Seether",
+  "album": "American Thighs"
+ },
+ "Sabotage|Beastie Boys": {
+  "title": "Sabotage",
+  "artist": "Beastie Boys",
+  "year": 1994,
+  "trackId": 724943324,
+  "itunes_year": 1994,
+  "track": "Sabotage",
+  "album": "Ill Communication"
+ },
+ "Glycerine|Bush": {
+  "title": "Glycerine",
+  "artist": "Bush",
+  "year": 1994,
+  "trackId": 1440946422,
+  "itunes_year": 1994,
+  "track": "Glycerine (Remastered)",
+  "album": "Sixteen Stone (Remastered)"
+ },
+ "Lump|The Presidents of the United States of America": {
+  "title": "Lump",
+  "artist": "The Presidents of the United States of America",
+  "year": 1995,
+  "trackId": 1861769246,
+  "itunes_year": 1995,
+  "track": "Lump",
+  "album": "The Presidents of The United States of America: Ten Year Super Bonus Special Anniversary Edition"
+ },
+ "Ironic|Alanis Morissette": {
+  "title": "Ironic",
+  "artist": "Alanis Morissette",
+  "year": 1995,
+  "trackId": 1715762825,
+  "itunes_year": 1995,
+  "track": "Ironic",
+  "album": "Jagged Little Pill (2015 Remaster)"
+ },
+ "Just a Girl|No Doubt": {
+  "title": "Just a Girl",
+  "artist": "No Doubt",
+  "year": 1995,
+  "trackId": 1440845532,
+  "itunes_year": 1995,
+  "track": "Just a Girl",
+  "album": "Tragic Kingdom"
+ },
+ "Don't Speak|No Doubt": {
+  "title": "Don't Speak",
+  "artist": "No Doubt",
+  "year": 1995,
+  "trackId": 1440845557,
+  "itunes_year": 1995,
+  "track": "Don't Speak",
+  "album": "Tragic Kingdom"
+ },
+ "Santeria|Sublime": {
+  "title": "Santeria",
+  "artist": "Sublime",
+  "year": 1996,
+  "trackId": 1440839501,
+  "itunes_year": 1996,
+  "track": "Santeria",
+  "album": "Sublime"
+ },
+ "Bitter Sweet Symphony|The Verve": {
+  "title": "Bitter Sweet Symphony",
+  "artist": "The Verve",
+  "year": 1997,
+  "trackId": 712767309,
+  "itunes_year": 1997,
+  "track": "Bitter Sweet Symphony",
+  "album": "Cruel Intentions (Music from the Original Motion Picture Soundtrack)"
+ },
+ "Semi-Charmed Life|Third Eye Blind": {
+  "title": "Semi-Charmed Life",
+  "artist": "Third Eye Blind",
+  "year": 1997,
+  "trackId": 164394654,
+  "itunes_year": 1997,
+  "track": "Semi-Charmed Life",
+  "album": "A Collection (Remastered)"
+ },
+ "Tubthumping|Chumbawamba": {
+  "title": "Tubthumping",
+  "artist": "Chumbawamba",
+  "year": 1997,
+  "trackId": 713773457,
+  "itunes_year": 1997,
+  "track": "Tubthumping",
+  "album": "Tubthumper"
+ },
+ "Everlong|Foo Fighters": {
+  "title": "Everlong",
+  "artist": "Foo Fighters",
+  "year": 1997,
+  "trackId": 362133505,
+  "itunes_year": 1997,
+  "track": "Everlong",
+  "album": "The Colour And The Shape"
+ },
+ "My Hero|Foo Fighters": {
+  "title": "My Hero",
+  "artist": "Foo Fighters",
+  "year": 1997,
+  "trackId": 362133488,
+  "itunes_year": 1997,
+  "track": "My Hero",
+  "album": "The Colour And The Shape"
+ },
+ "Learn to Fly|Foo Fighters": {
+  "title": "Learn to Fly",
+  "artist": "Foo Fighters",
+  "year": 1999,
+  "trackId": 334812018,
+  "itunes_year": 1999,
+  "track": "Learn to Fly",
+  "album": "Greatest Hits"
+ },
+ "Times Like These|Foo Fighters": {
+  "title": "Times Like These",
+  "artist": "Foo Fighters",
+  "year": 2002,
+  "trackId": 538257188,
+  "itunes_year": 2002,
+  "track": "Times Like These",
+  "album": "One By One (Deluxe Edition)"
+ },
+ "Best of You|Foo Fighters": {
+  "title": "Best of You",
+  "artist": "Foo Fighters",
+  "year": 2005,
+  "trackId": 300855110,
+  "itunes_year": 2005,
+  "track": "Best of You",
+  "album": "In Your Honor"
+ },
+ "The Pretender|Foo Fighters": {
+  "title": "The Pretender",
+  "artist": "Foo Fighters",
+  "year": 2007,
+  "trackId": 262743414,
+  "itunes_year": 2007,
+  "track": "The Pretender",
+  "album": "Echoes, Silence, Patience & Grace"
+ },
+ "Iris|Goo Goo Dolls": {
+  "title": "Iris",
+  "artist": "Goo Goo Dolls",
+  "year": 1998,
+  "trackId": 267537169,
+  "itunes_year": 1998,
+  "track": "Iris",
+  "album": "Greatest Hits, Vol. One: The Singles"
+ },
+ "Closing Time|Semisonic": {
+  "title": "Closing Time",
+  "artist": "Semisonic",
+  "year": 1998,
+  "trackId": 1443912092,
+  "itunes_year": 1998,
+  "track": "Closing Time",
+  "album": "20th Century Masters - The Millennium Collection: The Best of Semisonic"
+ },
+ "Freak on a Leash|Korn": {
+  "title": "Freak on a Leash",
+  "artist": "Korn",
+  "year": 1998,
+  "trackId": 1831584743,
+  "itunes_year": 1998,
+  "track": "Freak On a Leash",
+  "album": "Greatest Hits, Vol. 1"
+ },
+ "In the Aeroplane Over the Sea|Neutral Milk Hotel": {
+  "title": "In the Aeroplane Over the Sea",
+  "artist": "Neutral Milk Hotel",
+  "year": 1998,
+  "trackId": 1839077573,
+  "itunes_year": 1998,
+  "track": "In the Aeroplane Over the Sea",
+  "album": "In the Aeroplane Over the Sea"
+ },
+ "All Star|Smash Mouth": {
+  "title": "All Star",
+  "artist": "Smash Mouth",
+  "year": 1999,
+  "trackId": 6812891344,
+  "itunes_year": 1999,
+  "track": "All Star",
+  "album": "All-Star Sports Jams"
+ },
+ "All the Small Things|blink-182": {
+  "title": "All the Small Things",
+  "artist": "blink-182",
+  "year": 1999,
+  "trackId": 6841261359,
+  "itunes_year": 1999,
+  "track": "All The Small Things",
+  "album": "Greatest Hits"
+ },
+ "What's My Age Again?|blink-182": {
+  "title": "What's My Age Again?",
+  "artist": "blink-182",
+  "year": 1999,
+  "trackId": 1444118643,
+  "itunes_year": 1999,
+  "track": "What's My Age Again?",
+  "album": "Enema of the State"
+ },
+ "I Miss You|blink-182": {
+  "title": "I Miss You",
+  "artist": "blink-182",
+  "year": 2003,
+  "trackId": 1440846785,
+  "itunes_year": 2003,
+  "track": "I Miss You",
+  "album": "Blink-182 (Bonus Track Version)"
+ },
+ "Last Resort|Papa Roach": {
+  "title": "Last Resort",
+  "artist": "Papa Roach",
+  "year": 2000,
+  "trackId": 879738964,
+  "itunes_year": 2000,
+  "track": "Last Resort",
+  "album": "Ready To Rumble (Music From The Motion Picture)"
+ },
+ "In the End|Linkin Park": {
+  "title": "In the End",
+  "artist": "Linkin Park",
+  "year": 2000,
+  "trackId": 590431785,
+  "itunes_year": 2000,
+  "track": "In the End",
+  "album": "Hybrid Theory (Deluxe Edition)"
+ },
+ "Numb|Linkin Park": {
+  "title": "Numb",
+  "artist": "Linkin Park",
+  "year": 2003,
+  "trackId": 590423552,
+  "itunes_year": 2003,
+  "track": "Numb",
+  "album": "Meteora (Deluxe Edition)"
+ },
+ "Hate to Say I Told You So|The Hives": {
+  "title": "Hate to Say I Told You So",
+  "artist": "The Hives",
+  "year": 2000,
+  "trackId": 279692022,
+  "itunes_year": 2000,
+  "track": "Hate to Say I Told You So",
+  "album": "Veni Vidi Vicious"
+ },
+ "Yellow|Coldplay": {
+  "title": "Yellow",
+  "artist": "Coldplay",
+  "year": 2000,
+  "trackId": 1122782283,
+  "itunes_year": 2000,
+  "track": "Yellow",
+  "album": "Parachutes"
+ },
+ "Clocks|Coldplay": {
+  "title": "Clocks",
+  "artist": "Coldplay",
+  "year": 2002,
+  "trackId": 726126641,
+  "itunes_year": 2002,
+  "track": "Clocks",
+  "album": "Clocks - Single"
+ },
+ "The Scientist|Coldplay": {
+  "title": "The Scientist",
+  "artist": "Coldplay",
+  "year": 2002,
+  "trackId": 1122776155,
+  "itunes_year": 2002,
+  "track": "The Scientist",
+  "album": "A Rush of Blood to the Head"
+ },
+ "Fix You|Coldplay": {
+  "title": "Fix You",
+  "artist": "Coldplay",
+  "year": 2005,
+  "trackId": 1123076826,
+  "itunes_year": 2005,
+  "track": "Fix You",
+  "album": "X&Y"
+ },
+ "Last Nite|The Strokes": {
+  "title": "Last Nite",
+  "artist": "The Strokes",
+  "year": 2001,
+  "trackId": 266377010,
+  "itunes_year": 2001,
+  "track": "Last Nite",
+  "album": "Is This It"
+ },
+ "Someday|The Strokes": {
+  "title": "Someday",
+  "artist": "The Strokes",
+  "year": 2001,
+  "trackId": 266376993,
+  "itunes_year": 2001,
+  "track": "Someday",
+  "album": "Is This It"
+ },
+ "Reptilia|The Strokes": {
+  "title": "Reptilia",
+  "artist": "The Strokes",
+  "year": 2003,
+  "trackId": 302987569,
+  "itunes_year": 2003,
+  "track": "Reptilia",
+  "album": "Room On Fire"
+ },
+ "Fell in Love with a Girl|The White Stripes": {
+  "title": "Fell in Love with a Girl",
+  "artist": "The White Stripes",
+  "year": 2001,
+  "trackId": 577203754,
+  "itunes_year": 2001,
+  "track": "Fell In Love With a Girl",
+  "album": "Fell in Love With a Girl - Single"
+ },
+ "Seven Nation Army|The White Stripes": {
+  "title": "Seven Nation Army",
+  "artist": "The White Stripes",
+  "year": 2003,
+  "trackId": 1533513537,
+  "itunes_year": 2003,
+  "track": "Seven Nation Army",
+  "album": "Elephant"
+ },
+ "Chop Suey!|System of a Down": {
+  "title": "Chop Suey!",
+  "artist": "System of a Down",
+  "year": 2001,
+  "trackId": 273714640,
+  "itunes_year": 2001,
+  "track": "Chop Suey!",
+  "album": "Toxicity"
+ },
+ "Toxicity|System of a Down": {
+  "title": "Toxicity",
+  "artist": "System of a Down",
+  "year": 2001,
+  "trackId": 273714713,
+  "itunes_year": 2001,
+  "track": "Toxicity",
+  "album": "Toxicity"
+ },
+ "Fat Lip|Sum 41": {
+  "title": "Fat Lip",
+  "artist": "Sum 41",
+  "year": 2001,
+  "trackId": 1440659999,
+  "itunes_year": 2001,
+  "track": "Fat Lip",
+  "album": "All the Good Sh**: 14 Solid Gold Hits 2000-2008 (Deluxe Edition)"
+ },
+ "The Middle|Jimmy Eat World": {
+  "title": "The Middle",
+  "artist": "Jimmy Eat World",
+  "year": 2001,
+  "trackId": 1450030115,
+  "itunes_year": 2001,
+  "track": "The Middle",
+  "album": "Bleed American"
+ },
+ "New Slang|The Shins": {
+  "title": "New Slang",
+  "artist": "The Shins",
+  "year": 2001,
+  "trackId": 3271795,
+  "itunes_year": 2001,
+  "track": "New Slang",
+  "album": "Oh, Inverted World"
+ },
+ "Bring Me to Life|Evanescence": {
+  "title": "Bring Me to Life",
+  "artist": "Evanescence",
+  "year": 2003,
+  "trackId": 1440666111,
+  "itunes_year": 2003,
+  "track": "Bring Me to Life",
+  "album": "Fallen"
+ },
+ "Are You Gonna Be My Girl|Jet": {
+  "title": "Are You Gonna Be My Girl",
+  "artist": "Jet",
+  "year": 2003,
+  "trackId": 1778048261,
+  "itunes_year": 2003,
+  "track": "Are You Gonna Be My Girl",
+  "album": "Get Born (Deluxe Edition)"
+ },
+ "Such Great Heights|The Postal Service": {
+  "title": "Such Great Heights",
+  "artist": "The Postal Service",
+  "year": 2003,
+  "trackId": 597937190,
+  "itunes_year": 2003,
+  "track": "Such Great Heights",
+  "album": "Give Up (Deluxe 10th Anniversary Edition)"
+ },
+ "Maps|Yeah Yeah Yeahs": {
+  "title": "Maps",
+  "artist": "Yeah Yeah Yeahs",
+  "year": 2003,
+  "trackId": 1440908547,
+  "itunes_year": 2003,
+  "track": "Maps",
+  "album": "Fever to Tell (Deluxe Remastered)"
+ },
+ "Hysteria|Muse": {
+  "title": "Hysteria",
+  "artist": "Muse",
+  "year": 2003,
+  "trackId": 317961372,
+  "itunes_year": 2003,
+  "track": "Hysteria",
+  "album": "Hysteria - Single"
+ },
+ "Starlight|Muse": {
+  "title": "Starlight",
+  "artist": "Muse",
+  "year": 2006,
+  "trackId": 992221996,
+  "itunes_year": 2006,
+  "track": "Starlight",
+  "album": "Black Holes and Revelations"
+ },
+ "Supermassive Black Hole|Muse": {
+  "title": "Supermassive Black Hole",
+  "artist": "Muse",
+  "year": 2006,
+  "trackId": 294342486,
+  "itunes_year": 2006,
+  "track": "Supermassive Black Hole",
+  "album": "Twilight (Original Motion Picture Soundtrack)"
+ },
+ "Uprising|Muse": {
+  "title": "Uprising",
+  "artist": "Muse",
+  "year": 2009,
+  "trackId": 539822007,
+  "itunes_year": 2009,
+  "track": "Uprising",
+  "album": "Uprising - Single"
+ },
+ "Ocean Avenue|Yellowcard": {
+  "title": "Ocean Avenue",
+  "artist": "Yellowcard",
+  "year": 2003,
+  "trackId": 725822641,
+  "itunes_year": 2003,
+  "track": "Ocean Avenue",
+  "album": "Ocean Avenue"
+ },
+ "Take Me Out|Franz Ferdinand": {
+  "title": "Take Me Out",
+  "artist": "Franz Ferdinand",
+  "year": 2004,
+  "trackId": 315844084,
+  "itunes_year": 2004,
+  "track": "Take Me Out",
+  "album": "Franz Ferdinand"
+ },
+ "Somebody Told Me|The Killers": {
+  "title": "Somebody Told Me",
+  "artist": "The Killers",
+  "year": 2004,
+  "trackId": 1526194195,
+  "itunes_year": 2004,
+  "track": "Somebody Told Me",
+  "album": "Hot Fuss"
+ },
+ "When You Were Young|The Killers": {
+  "title": "When You Were Young",
+  "artist": "The Killers",
+  "year": 2006,
+  "trackId": 6812946977,
+  "itunes_year": 2006,
+  "track": "When You Were Young",
+  "album": "Sam's Town (Exclusive Edition)"
+ },
+ "Human|The Killers": {
+  "title": "Human",
+  "artist": "The Killers",
+  "year": 2008,
+  "trackId": 1719010117,
+  "itunes_year": 2008,
+  "track": "Human",
+  "album": "Rebel Diamonds"
+ },
+ "Float On|Modest Mouse": {
+  "title": "Float On",
+  "artist": "Modest Mouse",
+  "year": 2004,
+  "trackId": 190780833,
+  "itunes_year": 2004,
+  "track": "Float On",
+  "album": "Float On - Single"
+ },
+ "Rebellion (Lies)|Arcade Fire": {
+  "title": "Rebellion (Lies)",
+  "artist": "Arcade Fire",
+  "year": 2004,
+  "trackId": 1249418627,
+  "itunes_year": 2004,
+  "track": "Rebellion (Lies)",
+  "album": "Funeral"
+ },
+ "Wake Up|Arcade Fire": {
+  "title": "Wake Up",
+  "artist": "Arcade Fire",
+  "year": 2004,
+  "trackId": 1249418625,
+  "itunes_year": 2004,
+  "track": "Wake Up",
+  "album": "Funeral"
+ },
+ "Somewhere Only We Know|Keane": {
+  "title": "Somewhere Only We Know",
+  "artist": "Keane",
+  "year": 2004,
+  "trackId": 1445287036,
+  "itunes_year": 2004,
+  "track": "Somewhere Only We Know",
+  "album": "Somewhere Only We Know - EP"
+ },
+ "Helena|My Chemical Romance": {
+  "title": "Helena",
+  "artist": "My Chemical Romance",
+  "year": 2004,
+  "trackId": 1156311432,
+  "itunes_year": 2004,
+  "track": "Helena",
+  "album": "Three Cheers for Sweet Revenge"
+ },
+ "Welcome to the Black Parade|My Chemical Romance": {
+  "title": "Welcome to the Black Parade",
+  "artist": "My Chemical Romance",
+  "year": 2006,
+  "trackId": 209388682,
+  "itunes_year": 2006,
+  "track": "Welcome to the Black Parade",
+  "album": "The Black Parade"
+ },
+ "Teenagers|My Chemical Romance": {
+  "title": "Teenagers",
+  "artist": "My Chemical Romance",
+  "year": 2006,
+  "trackId": 209388998,
+  "itunes_year": 2006,
+  "track": "Teenagers",
+  "album": "The Black Parade"
+ },
+ "Sugar, We're Goin Down|Fall Out Boy": {
+  "title": "Sugar, We're Goin Down",
+  "artist": "Fall Out Boy",
+  "year": 2005,
+  "trackId": 1440725537,
+  "itunes_year": 2005,
+  "track": "Sugar, We're Goin Down",
+  "album": "Believers Never Die - Greatest Hits (Bonus Track Version)"
+ },
+ "Dirty Little Secret|The All-American Rejects": {
+  "title": "Dirty Little Secret",
+  "artist": "The All-American Rejects",
+  "year": 2005,
+  "trackId": 6789737479,
+  "itunes_year": 2005,
+  "track": "Dirty Little Secret",
+  "album": "Move Along"
+ },
+ "Gives You Hell|The All-American Rejects": {
+  "title": "Gives You Hell",
+  "artist": "The All-American Rejects",
+  "year": 2008,
+  "trackId": 1440770575,
+  "itunes_year": 2008,
+  "track": "Gives You Hell",
+  "album": "When the World Comes Down (Bonus Track Version)"
+ },
+ "Dakota|Stereophonics": {
+  "title": "Dakota",
+  "artist": "Stereophonics",
+  "year": 2005,
+  "trackId": 1763073894,
+  "itunes_year": 2005,
+  "track": "Dakota",
+  "album": "Dakota - Single"
+ },
+ "I Bet You Look Good on the Dancefloor|Arctic Monkeys": {
+  "title": "I Bet You Look Good on the Dancefloor",
+  "artist": "Arctic Monkeys",
+  "year": 2005,
+  "trackId": 111153391,
+  "itunes_year": 2005,
+  "track": "I Bet You Look Good on the Dancefloor",
+  "album": "Whatever People Say I Am, That's What I'm Not"
+ },
+ "Fluorescent Adolescent|Arctic Monkeys": {
+  "title": "Fluorescent Adolescent",
+  "artist": "Arctic Monkeys",
+  "year": 2007,
+  "trackId": 262575741,
+  "itunes_year": 2007,
+  "track": "Fluorescent Adolescent",
+  "album": "Fluorescent Adolescent - EP"
+ },
+ "505|Arctic Monkeys": {
+  "title": "505",
+  "artist": "Arctic Monkeys",
+  "year": 2007,
+  "trackId": 251499791,
+  "itunes_year": 2007,
+  "track": "505",
+  "album": "Favourite Worst Nightmare"
+ },
+ "R U Mine?|Arctic Monkeys": {
+  "title": "R U Mine?",
+  "artist": "Arctic Monkeys",
+  "year": 2012,
+  "trackId": 663097966,
+  "itunes_year": 2012,
+  "track": "R U Mine?",
+  "album": "AM"
+ },
+ "Do I Wanna Know?|Arctic Monkeys": {
+  "title": "Do I Wanna Know?",
+  "artist": "Arctic Monkeys",
+  "year": 2013,
+  "trackId": 663097965,
+  "itunes_year": 2013,
+  "track": "Do I Wanna Know?",
+  "album": "AM"
+ },
+ "I Wanna Be Yours|Arctic Monkeys": {
+  "title": "I Wanna Be Yours",
+  "artist": "Arctic Monkeys",
+  "year": 2013,
+  "trackId": 663098065,
+  "itunes_year": 2013,
+  "track": "I Wanna Be Yours",
+  "album": "AM"
+ },
+ "Naive|The Kooks": {
+  "title": "Naive",
+  "artist": "The Kooks",
+  "year": 2006,
+  "trackId": 714597985,
+  "itunes_year": 2006,
+  "track": "Naive",
+  "album": "Inside In / Inside Out (Bonus Track Version)"
+ },
+ "Chelsea Dagger|The Fratellis": {
+  "title": "Chelsea Dagger",
+  "artist": "The Fratellis",
+  "year": 2006,
+  "trackId": 1440665911,
+  "itunes_year": 2006,
+  "track": "Chelsea Dagger",
+  "album": "Costello Music (Bonus Track Version)"
+ },
+ "Young Folks|Peter Bjorn and John": {
+  "title": "Young Folks",
+  "artist": "Peter Bjorn and John",
+  "year": 2006,
+  "trackId": 285691557,
+  "itunes_year": 2006,
+  "track": "Young Folks",
+  "album": "Donkey Punch (Soundtrack from the Motion Picture)"
+ },
+ "Ruby|Kaiser Chiefs": {
+  "title": "Ruby",
+  "artist": "Kaiser Chiefs",
+  "year": 2007,
+  "trackId": 1443919262,
+  "itunes_year": 2007,
+  "track": "Ruby",
+  "album": "Yours Truly, Angry Mob (Deluxe)"
+ },
+ "Misery Business|Paramore": {
+  "title": "Misery Business",
+  "artist": "Paramore",
+  "year": 2007,
+  "trackId": 604804763,
+  "itunes_year": 2007,
+  "track": "Misery Business",
+  "album": "Riot!"
+ },
+ "Still Into You|Paramore": {
+  "title": "Still Into You",
+  "artist": "Paramore",
+  "year": 2013,
+  "trackId": 593148441,
+  "itunes_year": 2013,
+  "track": "Still Into You",
+  "album": "Paramore"
+ },
+ "Ain't It Fun|Paramore": {
+  "title": "Ain't It Fun",
+  "artist": "Paramore",
+  "year": 2013,
+  "trackId": 593148438,
+  "itunes_year": 2013,
+  "track": "Ain't It Fun",
+  "album": "Paramore"
+ },
+ "Electric Feel|MGMT": {
+  "title": "Electric Feel",
+  "artist": "MGMT",
+  "year": 2007,
+  "trackId": 264720106,
+  "itunes_year": 2007,
+  "track": "Electric Feel",
+  "album": "Oracular Spectacular"
+ },
+ "Little Dark Age|MGMT": {
+  "title": "Little Dark Age",
+  "artist": "MGMT",
+  "year": 2017,
+  "trackId": 1334814531,
+  "itunes_year": 2017,
+  "track": "Little Dark Age",
+  "album": "Little Dark Age"
+ },
+ "A-Punk|Vampire Weekend": {
+  "title": "A-Punk",
+  "artist": "Vampire Weekend",
+  "year": 2008,
+  "trackId": 270425151,
+  "itunes_year": 2008,
+  "track": "A-Punk",
+  "album": "Vampire Weekend"
+ },
+ "Harmony Hall|Vampire Weekend": {
+  "title": "Harmony Hall",
+  "artist": "Vampire Weekend",
+  "year": 2019,
+  "trackId": 1454428982,
+  "itunes_year": 2019,
+  "track": "Harmony Hall",
+  "album": "Father of the Bride"
+ },
+ "White Winter Hymnal|Fleet Foxes": {
+  "title": "White Winter Hymnal",
+  "artist": "Fleet Foxes",
+  "year": 2008,
+  "trackId": 281086428,
+  "itunes_year": 2008,
+  "track": "White Winter Hymnal",
+  "album": "Fleet Foxes"
+ },
+ "Mykonos|Fleet Foxes": {
+  "title": "Mykonos",
+  "artist": "Fleet Foxes",
+  "year": 2008,
+  "trackId": 276348360,
+  "itunes_year": 2008,
+  "track": "Mykonos",
+  "album": "Sun Giant - EP"
+ },
+ "Ain't No Rest for the Wicked|Cage the Elephant": {
+  "title": "Ain't No Rest for the Wicked",
+  "artist": "Cage the Elephant",
+  "year": 2008,
+  "trackId": 1437697155,
+  "itunes_year": 2008,
+  "track": "Ain't No Rest for the Wicked",
+  "album": "Cage the Elephant (Expanded Edition)"
+ },
+ "Cigarette Daydreams|Cage the Elephant": {
+  "title": "Cigarette Daydreams",
+  "artist": "Cage the Elephant",
+  "year": 2013,
+  "trackId": 683346502,
+  "itunes_year": 2013,
+  "track": "Cigarette Daydreams",
+  "album": "Melophobia"
+ },
+ "Sex on Fire|Kings of Leon": {
+  "title": "Sex on Fire",
+  "artist": "Kings of Leon",
+  "year": 2008,
+  "trackId": 290303003,
+  "itunes_year": 2008,
+  "track": "Sex On Fire",
+  "album": "Only By the Night"
+ },
+ "Use Somebody|Kings of Leon": {
+  "title": "Use Somebody",
+  "artist": "Kings of Leon",
+  "year": 2008,
+  "trackId": 290303018,
+  "itunes_year": 2008,
+  "track": "Use Somebody",
+  "album": "Only By the Night"
+ },
+ "1901|Phoenix": {
+  "title": "1901",
+  "artist": "Phoenix",
+  "year": 2009,
+  "trackId": 1771710539,
+  "itunes_year": 2009,
+  "track": "1901",
+  "album": "Wolfgang Amadeus Phoenix"
+ },
+ "Lisztomania|Phoenix": {
+  "title": "Lisztomania",
+  "artist": "Phoenix",
+  "year": 2009,
+  "trackId": 1771710017,
+  "itunes_year": 2009,
+  "track": "Lisztomania",
+  "album": "Wolfgang Amadeus Phoenix"
+ },
+ "Two Weeks|Grizzly Bear": {
+  "title": "Two Weeks",
+  "artist": "Grizzly Bear",
+  "year": 2009,
+  "trackId": 314837675,
+  "itunes_year": 2009,
+  "track": "Two Weeks",
+  "album": "Veckatimest"
+ },
+ "Home|Edward Sharpe & The Magnetic Zeros": {
+  "title": "Home",
+  "artist": "Edward Sharpe & The Magnetic Zeros",
+  "year": 2009,
+  "trackId": 716436758,
+  "itunes_year": 2009,
+  "track": "Home",
+  "album": "What to Expect When You're Expecting (Music from the Motion Picture)"
+ },
+ "Tighten Up|The Black Keys": {
+  "title": "Tighten Up",
+  "artist": "The Black Keys",
+  "year": 2010,
+  "trackId": 1052966897,
+  "itunes_year": 2010,
+  "track": "Tighten Up",
+  "album": "Brothers"
+ },
+ "Lonely Boy|The Black Keys": {
+  "title": "Lonely Boy",
+  "artist": "The Black Keys",
+  "year": 2011,
+  "trackId": 1052966684,
+  "itunes_year": 2011,
+  "track": "Lonely Boy",
+  "album": "El Camino"
+ },
+ "Pumped Up Kicks|Foster the People": {
+  "title": "Pumped Up Kicks",
+  "artist": "Foster the People",
+  "year": 2010,
+  "trackId": 435761212,
+  "itunes_year": 2010,
+  "track": "Pumped Up Kicks",
+  "album": "Torches"
+ },
+ "Sit Next to Me|Foster the People": {
+  "title": "Sit Next to Me",
+  "artist": "Foster the People",
+  "year": 2017,
+  "trackId": 1247002415,
+  "itunes_year": 2017,
+  "track": "Sit Next to Me",
+  "album": "Sacred Hearts Club"
+ },
+ "Midnight City|M83": {
+  "title": "Midnight City",
+  "artist": "M83",
+  "year": 2011,
+  "trackId": 1674599206,
+  "itunes_year": 2011,
+  "track": "Midnight City",
+  "album": "Midnight City (Remix EP) - EP"
+ },
+ "Somebody That I Used to Know|Gotye": {
+  "title": "Somebody That I Used to Know",
+  "artist": "Gotye",
+  "year": 2011,
+  "trackId": 1440754487,
+  "itunes_year": 2011,
+  "track": "Somebody That I Used to Know (feat. Kimbra)",
+  "album": "Making Mirrors"
+ },
+ "Myth|Beach House": {
+  "title": "Myth",
+  "artist": "Beach House",
+  "year": 2012,
+  "trackId": 509665325,
+  "itunes_year": 2012,
+  "track": "Myth",
+  "album": "Bloom"
+ },
+ "Space Song|Beach House": {
+  "title": "Space Song",
+  "artist": "Beach House",
+  "year": 2015,
+  "trackId": 997914096,
+  "itunes_year": 2015,
+  "track": "Space Song",
+  "album": "Depression Cherry"
+ },
+ "Feels Like We Only Go Backwards|Tame Impala": {
+  "title": "Feels Like We Only Go Backwards",
+  "artist": "Tame Impala",
+  "year": 2012,
+  "trackId": 1440826088,
+  "itunes_year": 2012,
+  "track": "Feels Like We Only Go Backwards",
+  "album": "Lonerism"
+ },
+ "Let It Happen|Tame Impala": {
+  "title": "Let It Happen",
+  "artist": "Tame Impala",
+  "year": 2015,
+  "trackId": 1440838060,
+  "itunes_year": 2015,
+  "track": "Let It Happen",
+  "album": "Currents"
+ },
+ "Dracula|Tame Impala": {
+  "title": "Dracula",
+  "artist": "Tame Impala",
+  "year": 2025,
+  "trackId": 1842444457,
+  "itunes_year": 2025,
+  "track": "Dracula",
+  "album": "Dracula - Single"
+ },
+ "Radioactive|Imagine Dragons": {
+  "title": "Radioactive",
+  "artist": "Imagine Dragons",
+  "year": 2012,
+  "trackId": 1641822071,
+  "itunes_year": 2012,
+  "track": "Radioactive",
+  "album": "Night Visions (Expanded Edition) [Super Deluxe]"
+ },
+ "Ho Hey|The Lumineers": {
+  "title": "Ho Hey",
+  "artist": "The Lumineers",
+  "year": 2012,
+  "trackId": 1754219314,
+  "itunes_year": 2012,
+  "track": "Ho Hey",
+  "album": "The Lumineers"
+ },
+ "Ophelia|The Lumineers": {
+  "title": "Ophelia",
+  "artist": "The Lumineers",
+  "year": 2016,
+  "trackId": 1754025109,
+  "itunes_year": 2016,
+  "track": "Ophelia",
+  "album": "Cleopatra (Deluxe Edition)"
+ },
+ "Take Me to Church|Hozier": {
+  "title": "Take Me to Church",
+  "artist": "Hozier",
+  "year": 2013,
+  "trackId": 900672609,
+  "itunes_year": 2013,
+  "track": "Take Me to Church",
+  "album": "Hozier (Expanded Edition)"
+ },
+ "Riptide|Vance Joy": {
+  "title": "Riptide",
+  "artist": "Vance Joy",
+  "year": 2013,
+  "trackId": 1022164261,
+  "itunes_year": 2013,
+  "track": "Riptide",
+  "album": "Dream Your Life Away (Special Edition)"
+ },
+ "Shut Up and Dance|Walk the Moon": {
+  "title": "Shut Up and Dance",
+  "artist": "Walk the Moon",
+  "year": 2014,
+  "trackId": 961298418,
+  "itunes_year": 2014,
+  "track": "Shut Up and Dance",
+  "album": "TALKING IS HARD (Expanded Edition)"
+ },
+ "Feel It Still|Portugal. The Man": {
+  "title": "Feel It Still",
+  "artist": "Portugal. The Man",
+  "year": 2017,
+  "trackId": 1229315050,
+  "itunes_year": 2017,
+  "track": "Feel It Still",
+  "album": "Woodstock"
+ },
+ "Motion Sickness|Phoebe Bridgers": {
+  "title": "Motion Sickness",
+  "artist": "Phoebe Bridgers",
+  "year": 2017,
+  "trackId": 1436646794,
+  "itunes_year": 2017,
+  "track": "Motion Sickness",
+  "album": "Stranger in the Alps (Deluxe Edition)"
+ },
+ "Kyoto|Phoebe Bridgers": {
+  "title": "Kyoto",
+  "artist": "Phoebe Bridgers",
+  "year": 2020,
+  "trackId": 1504699860,
+  "itunes_year": 2020,
+  "track": "Kyoto",
+  "album": "Punisher"
+ },
+ "Nobody|Mitski": {
+  "title": "Nobody",
+  "artist": "Mitski",
+  "year": 2018,
+  "trackId": 1373892799,
+  "itunes_year": 2018,
+  "track": "Nobody",
+  "album": "Be the Cowboy"
+ },
+ "Washing Machine Heart|Mitski": {
+  "title": "Washing Machine Heart",
+  "artist": "Mitski",
+  "year": 2018,
+  "trackId": 1373892802,
+  "itunes_year": 2018,
+  "track": "Washing Machine Heart",
+  "album": "Be the Cowboy"
+ },
+ "My Love Mine All Mine|Mitski": {
+  "title": "My Love Mine All Mine",
+  "artist": "Mitski",
+  "year": 2023,
+  "trackId": 1697335814,
+  "itunes_year": 2023,
+  "track": "My Love Mine All Mine",
+  "album": "The Land Is Inhospitable and So Are We"
+ },
+ "Bags|Clairo": {
+  "title": "Bags",
+  "artist": "Clairo",
+  "year": 2019,
+  "trackId": 1893175134,
+  "itunes_year": 2019,
+  "track": "Bags",
+  "album": "Immunity"
+ },
+ "Sofia|Clairo": {
+  "title": "Sofia",
+  "artist": "Clairo",
+  "year": 2019,
+  "trackId": 1893175139,
+  "itunes_year": 2019,
+  "track": "Sofia",
+  "album": "Immunity"
+ },
+ "Heat Waves|Glass Animals": {
+  "title": "Heat Waves",
+  "artist": "Glass Animals",
+  "year": 2020,
+  "trackId": 1680740761,
+  "itunes_year": 2020,
+  "track": "Heat Waves",
+  "album": "Dreamland (Real Life Edition)"
+ },
+ "Seventeen Going Under|Sam Fender": {
+  "title": "Seventeen Going Under",
+  "artist": "Sam Fender",
+  "year": 2021,
+  "trackId": 1636699006,
+  "itunes_year": 2021,
+  "track": "Seventeen Going Under",
+  "album": "Seventeen Going Under (Deluxe)"
+ },
+ "Chaise Longue|Wet Leg": {
+  "title": "Chaise Longue",
+  "artist": "Wet Leg",
+  "year": 2021,
+  "trackId": 1594742873,
+  "itunes_year": 2021,
+  "track": "Chaise Longue",
+  "album": "Wet Leg"
+ },
+ "Not Strong Enough|boygenius": {
+  "title": "Not Strong Enough",
+  "artist": "boygenius",
+  "year": 2023,
+  "trackId": 1666138718,
+  "itunes_year": 2023,
+  "track": "Not Strong Enough",
+  "album": "the record"
+ },
+ "Back to Friends|Sombr": {
+  "title": "Back to Friends",
+  "artist": "Sombr",
+  "year": 2024,
+  "trackId": 1786481197,
+  "itunes_year": 2024,
+  "track": "back to friends",
+  "album": "back to friends - Single"
+ },
+ "Rock Around the Clock|Bill Haley & His Comets": {
+  "title": "Rock Around the Clock",
+  "artist": "Bill Haley & His Comets",
+  "year": 1954,
+  "trackId": 6802837862,
+  "itunes_year": 1955,
+  "track": "Rock Around the Clock",
+  "album": "Rock Around the Clock",
+  "compilation": false,
+  "others": [
+   "Rock Around the Clock / 100 Years of Bill Haley 1955"
+  ]
+ },
+ "Peggy Sue|Buddy Holly": {
+  "title": "Peggy Sue",
+  "artist": "Buddy Holly",
+  "year": 1957,
+  "trackId": 1434877718,
+  "itunes_year": 1958,
+  "track": "Peggy Sue",
+  "album": "Buddy Holly",
+  "compilation": false,
+  "others": [
+   "Peggy Sue / Peggy Sue - Single 2013",
+   "Peggy Sue / Not Fade Away (Remastered) 2013",
+   "Peggy Sue / True Love Ways 2018"
+  ]
+ },
+ "Johnny B. Goode|Chuck Berry": {
+  "title": "Johnny B. Goode",
+  "artist": "Chuck Berry",
+  "year": 1958,
+  "trackId": 1425230917,
+  "itunes_year": 1955,
+  "track": "Johnny B. Goode",
+  "album": "Berry Is On Top",
+  "compilation": false,
+  "others": [
+   "Johnny B. Goode / Chuck Berry Twist 1955",
+   "Johnny B. Goode / The Great Twenty-Eight 1955",
+   "Johnny B. Goode / Dover Soul 2010"
+  ]
+ },
+ "House of the Rising Sun|The Animals": {
+  "title": "House of the Rising Sun",
+  "artist": "The Animals",
+  "year": 1964,
+  "trackId": 1453153998,
+  "itunes_year": 1963,
+  "track": "House of the Rising Sun",
+  "album": "The Animals",
+  "compilation": false,
+  "others": [
+   "House of the Rising Sun / The Animals (Bonus Track) 1964",
+   "House of the Rising Sun / Retrospective 1963",
+   "House of the Rising Sun / The Best of The Animals 1963"
+  ]
+ },
+ "Paint It Black|The Rolling Stones": {
+  "title": "Paint It Black",
+  "artist": "The Rolling Stones",
+  "year": 1966,
+  "trackId": 1440745782,
+  "itunes_year": 1966,
+  "track": "Paint It, Black",
+  "album": "Aftermath (US Version)",
+  "compilation": false,
+  "others": [
+   "Paint It Black / Hot Rocks 1964-1971 1966",
+   "Paint It, Black / The Rolling Stones 1963-1971 1966",
+   "Paint It, Black / Forty Licks 1966"
+  ]
+ },
+ "Jumpin' Jack Flash|The Rolling Stones": {
+  "title": "Jumpin' Jack Flash",
+  "artist": "The Rolling Stones",
+  "year": 1968,
+  "trackId": 1440776028,
+  "itunes_year": 1966,
+  "track": "Jumpin' Jack Flash (Mono)",
+  "album": "Stray Cats",
+  "compilation": false,
+  "others": [
+   "Jumpin' Jack Flash / Hot Rocks 1964-1971 1968",
+   "Jumpin' Jack Flash / Jumpin' Jack Flash / Child Of The Moon - EP 1968",
+   "Jumpin' Jack Flash / Forty Licks 1968"
+  ]
+ },
+ "White Rabbit|Jefferson Airplane": {
+  "title": "White Rabbit",
+  "artist": "Jefferson Airplane",
+  "year": 1967,
+  "trackId": 394580478,
+  "itunes_year": 1966,
+  "track": "White Rabbit",
+  "album": "Cleared For Take-Off",
+  "compilation": false,
+  "others": [
+   "White Rabbit / Surrealistic Pillow (2003 Bonus Track Edition) 1967",
+   "White Rabbit / Jefferson Airplane Loves You 1967",
+   "White Rabbit / The Worst of Jefferson Airplane 1967"
+  ]
+ },
+ "Somebody to Love|Jefferson Airplane": {
+  "title": "Somebody to Love",
+  "artist": "Jefferson Airplane",
+  "year": 1967,
+  "trackId": 394580473,
+  "itunes_year": 1966,
+  "track": "Somebody To Love",
+  "album": "Cleared For Take-Off",
+  "compilation": false,
+  "others": [
+   "Somebody to Love / Surrealistic Pillow (2003 Bonus Track Edition) 1967",
+   "Somebody to Love (Mono Single Version) / Surrealistic Pillow (2003 Bonus Track Edition) 1967",
+   "Somebody to Love / The Worst of Jefferson Airplane 1967"
+  ]
+ },
+ "Fortunate Son|Creedence Clearwater Revival": {
+  "title": "Fortunate Son",
+  "artist": "Creedence Clearwater Revival",
+  "year": 1969,
+  "trackId": 1440950725,
+  "itunes_year": 1968,
+  "track": "Fortunate Son",
+  "album": "Willy and the Poor Boys",
+  "compilation": false,
+  "others": [
+   "Fortunate Son / Chronicle: The 20 Greatest Hits 1968",
+   "Fortunate Son / Chronicle: The 20 Greatest Hits (Remastered 2023 / Hi Res) 1968",
+   "Fortunate Son / The Long Road Home - The Ultimate John Fogerty / Creedence Collection 1968"
+  ]
+ },
+ "Proud Mary|Creedence Clearwater Revival": {
+  "title": "Proud Mary",
+  "artist": "Creedence Clearwater Revival",
+  "year": 1969,
+  "trackId": 1440946827,
+  "itunes_year": 1969,
+  "track": "Proud Mary",
+  "album": "Bayou Country",
+  "compilation": false,
+  "others": [
+   "Proud Mary / The Complete Collection (Digital Box) [iTunes] 1968",
+   "Proud Mary / The Long Road Home - The Ultimate John Fogerty / Creedence Collection 1968",
+   "Proud Mary (Mono Single) / The Singles Collection 1968"
+  ]
+ },
+ "\"Heroes\"|David Bowie": {
+  "title": "\"Heroes\"",
+  "artist": "David Bowie",
+  "year": 1977,
+  "trackId": 697240918,
+  "itunes_year": 1975,
+  "track": "Heroes (Single Version)",
+  "album": "Changesbowie",
+  "compilation": false,
+  "others": [
+   "\"Heroes\" (2017 Remaster) / \"Heroes\" (2017 Remaster) 1977",
+   "Heroes (Single Version) / Re:Call 3 1977",
+   "\"Heroes\" (2017 Remastered Version) / \"Heroes\" 1977"
+  ]
+ },
+ "The Chain|Fleetwood Mac": {
+  "title": "The Chain",
+  "artist": "Fleetwood Mac",
+  "year": 1977,
+  "trackId": 1792535570,
+  "itunes_year": 1974,
+  "track": "The Chain (2004 Remaster)",
+  "album": "Fleetwood Mac 1975 to 1987",
+  "compilation": false,
+  "others": [
+   "The Chain / Rumours (Super Deluxe Edition) 1977",
+   "The Chain / Rumours 1977",
+   "The Chain / Rumours (Deluxe Edition) 1977"
+  ]
+ },
+ "More Than a Feeling|Boston": {
+  "title": "More Than a Feeling",
+  "artist": "Boston",
+  "year": 1976,
+  "trackId": 913902137,
+  "itunes_year": 1976,
+  "track": "More Than a Feeling",
+  "album": "Boston",
+  "compilation": false,
+  "others": [
+   "More Than a Feeling / Rock: The Train Kept a Rollin' 1966",
+   "More Than a Feeling / Rock: The Train Kept a Rollin' 1966",
+   "More Than a Feeling / '70s Greatest Hits 1976"
+  ]
+ },
+ "Carry On Wayward Son|Kansas": {
+  "title": "Carry On Wayward Son",
+  "artist": "Kansas",
+  "year": 1976,
+  "trackId": 949584881,
+  "itunes_year": 1976,
+  "track": "Carry On Wayward Son",
+  "album": "Miracles Out of Nowhere",
+  "compilation": false,
+  "others": [
+   "Carry On Wayward Son / Leftoverture (Expanded Edition) 1976",
+   "Carry On Wayward Son / Rock: The Train Kept a Rollin' 1966",
+   "Carry On Wayward Son / Rock: The Train Kept a Rollin' 1966"
+  ]
+ },
+ "Anarchy in the U.K.|Sex Pistols": {
+  "title": "Anarchy in the U.K.",
+  "artist": "Sex Pistols",
+  "year": 1976,
+  "trackId": 266317279,
+  "itunes_year": 1977,
+  "track": "Anarchy In the U.K.",
+  "album": "Never Mind the Bollocks, Here's the Sex Pistols",
+  "compilation": false,
+  "others": []
+ },
+ "Barracuda|Heart": {
+  "title": "Barracuda",
+  "artist": "Heart",
+  "year": 1977,
+  "trackId": 1308614456,
+  "itunes_year": 1977,
+  "track": "Barracuda",
+  "album": "Charlie's Angels - Music From the Motion Picture",
+  "compilation": false,
+  "others": [
+   "Barracuda / Little Queen 1977",
+   "Barracuda / Rock: The Train Kept a Rollin' 1966",
+   "Barracuda / Rock: The Train Kept a Rollin' 1966"
+  ]
+ },
+ "Friday I'm in Love|The Cure": {
+  "title": "Friday I'm in Love",
+  "artist": "The Cure",
+  "year": 1992,
+  "trackId": 1636273564,
+  "itunes_year": 1984,
+  "track": "Friday I'm In Love (2022 Remaster)",
+  "album": "Wish (30th Anniversary Deluxe Edition)",
+  "compilation": false,
+  "others": [
+   "Friday I'm In Love (2022 Remaster) / Wish (30th Anniversary Remaster) 1984",
+   "Friday I'm In Love / Wish 1992",
+   "Friday I'm In Love (Remastered Galore Version) / Galore 1992"
+  ]
+ },
+ "Eye of the Tiger|Survivor": {
+  "title": "Eye of the Tiger",
+  "artist": "Survivor",
+  "year": 1982,
+  "trackId": 254685026,
+  "itunes_year": 1982,
+  "track": "Eye of the Tiger",
+  "album": "Eye of the Tiger (Remastered)",
+  "compilation": false,
+  "others": [
+   "Eye Of The Tiger / The Rocky Story 1981",
+   "Eye of the Tiger / 30 Todo Dia, Vol. 2 1981",
+   "Eye of the Tiger / Rocky III: (Original Motion Picture Score) 1982"
+  ]
+ },
+ "One|U2": {
+  "title": "One",
+  "artist": "U2",
+  "year": 1991,
+  "trackId": 1445168786,
+  "itunes_year": 1988,
+  "track": "One",
+  "album": "One - EP",
+  "compilation": false,
+  "others": [
+   "One / Achtung Baby 1991",
+   "One / Achtung Baby (30th Anniversary Edition) 1991",
+   "One / Achtung Baby (20th Anniversary Deluxe Edition) 1991"
+  ]
+ },
+ "Summer of '69|Bryan Adams": {
+  "title": "Summer of '69",
+  "artist": "Bryan Adams",
+  "year": 1984,
+  "trackId": 1676125928,
+  "itunes_year": 1983,
+  "track": "Summer Of '69",
+  "album": "Reckless",
+  "compilation": false,
+  "others": [
+   "Summer of '69 / Reckless (30th Anniversary) [Deluxe Edition] 1984",
+   "Summer Of '69 / Anthology 1983"
+  ]
+ },
+ "Personal Jesus|Depeche Mode": {
+  "title": "Personal Jesus",
+  "artist": "Depeche Mode",
+  "year": 1989,
+  "trackId": 1174246806,
+  "itunes_year": 1989,
+  "track": "Personal Jesus",
+  "album": "Violator (Deluxe)",
+  "compilation": false,
+  "others": [
+   "Personal Jesus / DMBX4 1989",
+   "Personal Jesus / Violator 1990",
+   "Personal Jesus (Single Version) / The Singles 86-98 1987"
+  ]
+ },
+ "Kryptonite|3 Doors Down": {
+  "title": "Kryptonite",
+  "artist": "3 Doors Down",
+  "year": 2000,
+  "trackId": 1440664900,
+  "itunes_year": 2000,
+  "track": "Kryptonite",
+  "album": "The Better Life",
+  "compilation": false,
+  "others": [
+   "Kryptonite / The Better Life (Deluxe Edition) 2000",
+   "Kryptonite / The Better Life (20th Anniversary / Deluxe) 2000",
+   "Kryptonite / When I'm Gone Hit Pack - Single 2000"
+  ]
+ },
+ "Banquet|Bloc Party": {
+  "title": "Banquet",
+  "artist": "Bloc Party",
+  "year": 2005,
+  "trackId": 1439643606,
+  "itunes_year": 2004,
+  "track": "Banquet",
+  "album": "Bloc Party - EP",
+  "compilation": false,
+  "others": [
+   "Banquet / Silent Alarm 2005",
+   "Banquet / Banquet - Single 2005",
+   "Banquet / Dim Mak Indie Vault, Vol. 1 2004"
+  ]
+ },
+ "Chasing Cars|Snow Patrol": {
+  "title": "Chasing Cars",
+  "artist": "Snow Patrol",
+  "year": 2006,
+  "trackId": 1440758864,
+  "itunes_year": 2005,
+  "track": "Chasing Cars",
+  "album": "Eyes Open (Bonus Track Version)",
+  "compilation": false,
+  "others": [
+   "Chasing Cars / Eyes Open 2005",
+   "Chasing Cars / Eyes Open (Deluxe Edition) 2005",
+   "Chasing Cars / Eyes Open 2005"
+  ]
+ },
+ "Kids|MGMT": {
+  "title": "Kids",
+  "artist": "MGMT",
+  "year": 2007,
+  "trackId": 1846932599,
+  "itunes_year": 2005,
+  "track": "Kids",
+  "album": "Time to Pretend - EP",
+  "compilation": false,
+  "others": [
+   "Kids / Oracular Spectacular 2007",
+   "Kids / Oracular Spectacular 2007",
+   "Kids / American Teen (Music from the Motion Picture) 2007"
+  ]
+ },
+ "Time to Pretend|MGMT": {
+  "title": "Time to Pretend",
+  "artist": "MGMT",
+  "year": 2008,
+  "trackId": 273519673,
+  "itunes_year": 2007,
+  "track": "Time to Pretend",
+  "album": "Oracular Spectacular",
+  "compilation": false,
+  "others": [
+   "Time to Pretend / 21 (Music from the Motion Picture) 2007",
+   "Time To Pretend / Saltburn (Music From The Motion Picture) 2011"
+  ]
+ },
+ "Heartbreak Hotel|Elvis Presley": {
+  "title": "Heartbreak Hotel",
+  "artist": "Elvis Presley",
+  "year": 1956,
+  "trackId": 1880565693,
+  "itunes_year": 1956,
+  "track": "Heartbreak Hotel",
+  "album": "Stuck On You",
+  "compilation": false,
+  "others": [
+   "Heartbreak Hotel / Elvis Presley: The Searcher (The Original Soundtrack) [Deluxe] 1956",
+   "Heartbreak Hotel / Elvis Presley: The Searcher (The Original Soundtrack) 1956",
+   "Heartbreak Hotel / Elvis' Golden Records 1956"
+  ]
+ },
+ "Come Together|The Beatles": {
+  "title": "Come Together",
+  "artist": "The Beatles",
+  "year": 1969,
+  "trackId": 1441164430,
+  "itunes_year": 1969,
+  "track": "Come Together",
+  "album": "Abbey Road (Remastered)",
+  "compilation": false,
+  "others": [
+   "Come Together / The Beatles 1967-1970 (The Blue Album) 1969",
+   "Come Together / 1 1969"
+  ]
+ },
+ "Man in the Box|Alice in Chains": {
+  "title": "Man in the Box",
+  "artist": "Alice in Chains",
+  "year": 1990,
+  "trackId": 274953022,
+  "itunes_year": 1990,
+  "track": "Man in the Box",
+  "album": "Facelift",
+  "compilation": false,
+  "others": [
+   "Man In the Box / Music Bank 1990",
+   "Man In the Box / Greatest Hits 1990",
+   "Man In the Box / Nothing Safe: The Best of the Box 1990"
+  ]
+ },
+ "Smells Like Teen Spirit|Nirvana": {
+  "title": "Smells Like Teen Spirit",
+  "artist": "Nirvana",
+  "year": 1991,
+  "trackId": 1413921155,
+  "itunes_year": 1991,
+  "track": "Smells Like Teen Spirit",
+  "album": "Nirvana",
+  "compilation": false,
+  "others": [
+   "Smells Like Teen Spirit / Nevermind 1991",
+   "Smells Like Teen Spirit / Nevermind (Super Deluxe Edition) 1991",
+   "Smells Like Teen Spirit / Nevermind (Deluxe Edition) 1991"
+  ]
+ },
+ "Jeremy|Pearl Jam": {
+  "title": "Jeremy",
+  "artist": "Pearl Jam",
+  "year": 1991,
+  "trackId": 425465353,
+  "itunes_year": 1991,
+  "track": "Jeremy",
+  "album": "Ten",
+  "compilation": false,
+  "others": []
+ },
+ "Killing in the Name|Rage Against the Machine": {
+  "title": "Killing in the Name",
+  "artist": "Rage Against the Machine",
+  "year": 1992,
+  "trackId": 191450927,
+  "itunes_year": 1992,
+  "track": "Killing In the Name",
+  "album": "Rage Against the Machine",
+  "compilation": false,
+  "others": [
+   "Killing In The Name / Rage Against The Machine - XX (20th Anniversary Special Edition) 1992",
+   "Killing In The Name / 80s & 90s Party Hits 1992",
+   "Killing In the Name / 90s Hits / Top 100 Songs 1992"
+  ]
+ },
+ "Creep|Radiohead": {
+  "title": "Creep",
+  "artist": "Radiohead",
+  "year": 1992,
+  "trackId": 1097862231,
+  "itunes_year": 1992,
+  "track": "Creep",
+  "album": "Pablo Honey",
+  "compilation": false,
+  "others": [
+   "Creep / Creep - EP 1992",
+   "Creep / Creep - EP 1992"
+  ]
+ },
+ "Linger|The Cranberries": {
+  "title": "Linger",
+  "artist": "The Cranberries",
+  "year": 1993,
+  "trackId": null
+ },
+ "Good Riddance (Time of Your Life)|Green Day": {
+  "title": "Good Riddance (Time of Your Life)",
+  "artist": "Green Day",
+  "year": 1997,
+  "trackId": 1160991171,
+  "itunes_year": 1997,
+  "track": "Good Riddance (Time of Your Life)",
+  "album": "International Superhits!",
+  "compilation": false,
+  "others": [
+   "Good Riddance (Time of Your Life) / Nimrod 1997",
+   "Good Riddance (Time of Your Life) / Nimrod 1997",
+   "Good Riddance (Time of Your Life) / Greatest Hits: God's Favorite Band 1997"
+  ]
+ },
+ "American Idiot|Green Day": {
+  "title": "American Idiot",
+  "artist": "Green Day",
+  "year": 2004,
+  "trackId": 346253831,
+  "itunes_year": 2004,
+  "track": "American Idiot",
+  "album": "American Idiot",
+  "compilation": false,
+  "others": [
+   "American Idiot / American Idiot (Deluxe Edition) 2004",
+   "American Idiot / American Idiot 2004",
+   "American Idiot / Greatest Hits: God's Favorite Band 2017"
+  ]
+ },
+ "Boulevard of Broken Dreams|Green Day": {
+  "title": "Boulevard of Broken Dreams",
+  "artist": "Green Day",
+  "year": 2004,
+  "trackId": 1161539476,
+  "itunes_year": 2004,
+  "track": "Boulevard of Broken Dreams",
+  "album": "American Idiot",
+  "compilation": false,
+  "others": [
+   "Boulevard of Broken Dreams / Boulevard of Broken Dreams - Single 2004",
+   "Boulevard of Broken Dreams / Greatest Hits: God's Favorite Band 2004"
+  ]
+ },
+ "Undone (The Sweater Song)|Weezer": {
+  "title": "Undone (The Sweater Song)",
+  "artist": "Weezer",
+  "year": 1994,
+  "trackId": null
+ },
+ "Island in the Sun|Weezer": {
+  "title": "Island in the Sun",
+  "artist": "Weezer",
+  "year": 2001,
+  "trackId": 1440868258,
+  "itunes_year": 2002,
+  "track": "Island In the Sun",
+  "album": "Weezer (Green Album)",
+  "compilation": false,
+  "others": [
+   "Island In the Sun / Blue / Green / Red 2002",
+   "Island In the Sun / iTunes Originals: Weezer 2002",
+   "Island In the Sun / Lance Armstrong: Run Longer 2002"
+  ]
+ },
+ "Live Forever|Oasis": {
+  "title": "Live Forever",
+  "artist": "Oasis",
+  "year": 1994,
+  "trackId": null
+ },
+ "Girls & Boys|Blur": {
+  "title": "Girls & Boys",
+  "artist": "Blur",
+  "year": 1994,
+  "trackId": null
+ },
+ "You Oughta Know|Alanis Morissette": {
+  "title": "You Oughta Know",
+  "artist": "Alanis Morissette",
+  "year": 1995,
+  "trackId": 1715762421,
+  "itunes_year": 1995,
+  "track": "You Oughta Know",
+  "album": "Jagged Little Pill (2015 Remaster)",
+  "compilation": false,
+  "others": [
+   "You Oughta Know / Jagged Little Pill 1995",
+   "You Oughta Know / Jagged Little Pill (25th Anniversary Deluxe Edition) 1995",
+   "You Oughta Know (2015 Remastered) / Jagged Little Pill (2015 Remastered) 1995"
+  ]
+ },
+ "What I Got|Sublime": {
+  "title": "What I Got",
+  "artist": "Sublime",
+  "year": 1996,
+  "trackId": 1440839096,
+  "itunes_year": 1996,
+  "track": "What I Got",
+  "album": "Sublime",
+  "compilation": false,
+  "others": [
+   "What I Got / Sublime (Deluxe Edition) 1996",
+   "What I Got / 20th Century Masters - The Millennium Collection: The Best of Sublime 1996",
+   "What I Got / Throwback Tunes: 90s 1996"
+  ]
+ },
+ "Flagpole Sitta|Harvey Danger": {
+  "title": "Flagpole Sitta",
+  "artist": "Harvey Danger",
+  "year": 1997,
+  "trackId": 1440923493,
+  "itunes_year": 1998,
+  "track": "Flagpole Sitta",
+  "album": "Where Have All the Merrymakers Gone?",
+  "compilation": false,
+  "others": [
+   "Flagpole Sitta / Scooby-Doo 2: Monsters Unleashed (Original Soundtrack) 2004"
+  ]
+ },
+ "Heads Will Roll|Yeah Yeah Yeahs": {
+  "title": "Heads Will Roll",
+  "artist": "Yeah Yeah Yeahs",
+  "year": 2009,
+  "trackId": 1440771850,
+  "itunes_year": 2009,
+  "track": "Heads Will Roll",
+  "album": "It's Blitz! (Deluxe Edition)",
+  "compilation": false,
+  "others": [
+   "Heads Will Roll / It's Blitz! 2009",
+   "Heads Will Roll / iTunes Originals: Yeah Yeah Yeahs 2009"
+  ]
+ },
+ "I Write Sins Not Tragedies|Panic! At The Disco": {
+  "title": "I Write Sins Not Tragedies",
+  "artist": "Panic! At The Disco",
+  "year": 2005,
+  "trackId": 1846923416,
+  "itunes_year": 2005,
+  "track": "I Write Sins Not Tragedies (2025 Remaster)",
+  "album": "A Fever You Can't Sweat Out (20th Anniversary Deluxe)",
+  "compilation": false,
+  "others": [
+   "I Write Sins Not Tragedies / A Fever You Can't Sweat Out 2005",
+   "I Write Sins Not Tragedies / Only Hits 2005"
+  ]
+ },
+ "Oxford Comma|Vampire Weekend": {
+  "title": "Oxford Comma",
+  "artist": "Vampire Weekend",
+  "year": 2008,
+  "trackId": 270425147,
+  "itunes_year": 2007,
+  "track": "Oxford Comma",
+  "album": "Vampire Weekend",
+  "compilation": false,
+  "others": [
+   "Oxford Comma / Oxford Comma - Single 2007",
+   "Oxford Comma / I Love You, Man (Music from the Motion Picture) 2007"
+  ]
+ },
+ "Little Lion Man|Mumford & Sons": {
+  "title": "Little Lion Man",
+  "artist": "Mumford & Sons",
+  "year": 2009,
+  "trackId": 1771710643,
+  "itunes_year": 2009,
+  "track": "Little Lion Man",
+  "album": "Sigh No More",
+  "compilation": false,
+  "others": []
+ },
+ "Gold on the Ceiling|The Black Keys": {
+  "title": "Gold on the Ceiling",
+  "artist": "The Black Keys",
+  "year": 2011,
+  "trackId": 566802883,
+  "itunes_year": 2011,
+  "track": "Gold On the Ceiling",
+  "album": "Tour Rehearsal Tapes - EP",
+  "compilation": false,
+  "others": [
+   "Gold On the Ceiling / El Camino 2011"
+  ]
+ },
+ "The Less I Know the Better|Tame Impala": {
+  "title": "The Less I Know the Better",
+  "artist": "Tame Impala",
+  "year": 2015,
+  "trackId": 1440838488,
+  "itunes_year": 2015,
+  "track": "The Less I Know the Better",
+  "album": "Currents",
+  "compilation": false,
+  "others": [
+   "The Less I Know The Better / Kochen & Gute Laune 2015",
+   "The Less I Know The Better / Top Viral Throwbacks 2015"
+  ]
  }
 }

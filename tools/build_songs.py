@@ -5,7 +5,21 @@ here = os.path.dirname(os.path.abspath(__file__))
 res = json.load(open(os.path.join(here, "data/resolved.json")))
 # When the listed year and the earliest iTunes year disagree, the song is dropped
 # unless it is settled here by hand: the year the song first came out.
-YEAR = {}
+# For older songs iTunes often shows a compilation or reissue date, so these were
+# checked by hand: the pinned track is the original recording and the year is right.
+YEAR = {k: res[k]["year"] for k in [
+    "Rock Around the Clock|Bill Haley & His Comets", "Peggy Sue|Buddy Holly", "Johnny B. Goode|Chuck Berry",
+    "House of the Rising Sun|The Animals", "Jumpin' Jack Flash|The Rolling Stones",
+    "White Rabbit|Jefferson Airplane", "Somebody to Love|Jefferson Airplane",
+    "Fortunate Son|Creedence Clearwater Revival", '"Heroes"|David Bowie', "The Chain|Fleetwood Mac",
+    "Anarchy in the U.K.|Sex Pistols", "Friday I'm in Love|The Cure", "One|U2", "Summer of '69|Bryan Adams",
+    "Chasing Cars|Snow Patrol", "Island in the Sun|Weezer", "Flagpole Sitta|Harvey Danger",
+    "Oxford Comma|Vampire Weekend",
+]}
+# Left out: only an early EP recording is available, not the well-known version.
+DROP = {"Banquet|Bloc Party", "Kids|MGMT", "Time to Pretend|MGMT"}
+for k in DROP:
+    res.pop(k, None)
 for k, y in YEAR.items():
     assert k in res, k
     res[k] = {**res[k], "year": y, "itunes_year": y}
