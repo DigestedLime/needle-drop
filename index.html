@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Needle Drop — rock &amp; indie timeline game</title>
+<meta name="description" content="A rock and indie timeline game, from Chuck Berry to now. Hear a song, drop it where it belongs.">
+<style>
+  :root {
+    --bg: #efe6d2; --panel: #fbf6ea; --line: #d6c7a8; --ink: #1d1712; --mute: #6b5f4d;
+    --accent: #c4301c; --good: #2d7a4b; --bad: #b3261e;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); min-height: 100vh; }
+  main { max-width: 560px; margin: 0 auto; padding: 20px 16px 80px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 30px; margin: 0; letter-spacing: -0.01em; }
+  h1 span { color: var(--accent); }
+  nav { display: flex; gap: 6px; }
+  nav button { background: none; border: 1px solid var(--line); color: var(--mute); padding: 6px 12px; border-radius: 999px; cursor: pointer; font: inherit; font-size: 14px; }
+  nav button.on { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .sub { color: var(--mute); font-size: 14px; margin: 6px 0 18px; }
+  .status { display: flex; justify-content: space-between; color: var(--mute); font-size: 14px; margin-bottom: 10px; font-variant-numeric: tabular-nums; }
+  .now { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: flex; gap: 14px; align-items: center; position: sticky; top: 8px; z-index: 2; box-shadow: 0 8px 20px #3a2a1426; }
+  .play { flex: none; width: 60px; height: 60px; border-radius: 50%; border: none; cursor: pointer; display: grid; place-items: center;
+    background: radial-gradient(circle, var(--accent) 0 34%, #161210 35% 100%), #161210; color: #fff; font-size: 18px;
+    box-shadow: inset 0 0 0 6px #161210, inset 0 0 0 7px #3b322a, inset 0 0 0 13px #161210, inset 0 0 0 14px #3b322a; }
+  .play.spin { animation: spin 1.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .play.spin { animation: none; } }
+  .play:disabled { opacity: .35; cursor: default; }
+  .now .t { font-weight: 650; font-size: 17px; }
+  .now .a { color: var(--mute); font-size: 15px; }
+  .now .hint { color: var(--mute); font-size: 13px; margin-top: 4px; }
+  .bar { height: 3px; background: var(--line); border-radius: 2px; margin-top: 8px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--accent); }
+  .timeline { margin-top: 18px; display: flex; flex-direction: column; }
+  .card { display: flex; align-items: center; gap: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .card img { width: 44px; height: 44px; border-radius: 6px; flex: none; background: var(--line); }
+  .card .yr { font-size: 22px; font-weight: 750; width: 64px; flex: none; font-variant-numeric: tabular-nums; }
+  .card .meta { min-width: 0; }
+  .card .meta div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card .meta .a { color: var(--mute); font-size: 14px; }
+  .card.good { border-color: var(--good); }
+  .card.bad { border-color: var(--bad); }
+  .card.good .yr { color: var(--good); }
+  .card.bad .yr { color: var(--bad); }
+  .card.flash { animation: flash .9s ease-out; }
+  @keyframes flash { from { transform: scale(1.03); } to { transform: none; } }
+  .gap { height: 14px; display: flex; align-items: center; justify-content: center; }
+  .gap button { width: 100%; border: 1.5px dashed var(--line); background: none; color: var(--mute); border-radius: 10px; padding: 8px; font: inherit; font-size: 14px; cursor: pointer; margin: 6px 0; }
+  .gap button:hover, .gap button:focus-visible { border-color: var(--accent); color: var(--accent); outline: none; }
+  .gap.open { height: auto; }
+  .end { text-align: center; padding: 20px 0 4px; }
+  .end .big { font-size: 40px; font-weight: 800; }
+  .end .row { font-size: 22px; letter-spacing: 2px; margin: 8px 0; }
+  .end button { margin: 6px; background: var(--ink); color: var(--bg); border: none; padding: 10px 18px; border-radius: 999px; font: inherit; font-weight: 600; cursor: pointer; }
+  .end button.ghost { background: none; color: var(--ink); border: 1px solid var(--line); }
+  footer { color: var(--mute); font-size: 12px; text-align: center; margin-top: 40px; }
+  footer a { color: var(--mute); }
+  @media (max-width: 420px) { h1 { font-size: 22px; } .card .yr { width: 52px; font-size: 19px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Needle <span>Drop</span></h1>
+    <nav>
+      <button id="m-daily">Daily</button>
+      <button id="m-endless">Endless</button>
+    </nav>
+  </header>
+  <p class="sub" id="sub"></p>
+  <div class="status"><span id="left"></span><span id="score"></span></div>
+  <section class="now" id="now"></section>
+  <section class="timeline" id="tl"></section>
+  <section class="end" id="end" hidden></section>
+  <footer>Rock &amp; indie from the 1950s to now. Song previews courtesy of Apple Music / iTunes.</footer>
+</main>
+<audio id="audio" preload="auto"></audio>
+<script src="songs.js"></script>
+<script>
+const DAILY_ROUNDS = 8, LIVES = 3;
+const $ = id => document.getElementById(id);
+const audio = $("audio");
+const songs = SONGS.map(([title, artist, year, trackId], id) => ({ id, title, artist, year, trackId }));
+
+// ---------- seeded randomness ----------
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffle(arr, rand = Math.random) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function todayKey() { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
+
+// Today's anchor + songs, plus spares that stand in if a preview won't load.
+const SPARES = 8;
+function dailyDeck() {
+  const seed = +todayKey().replace(/-/g, "");
+  return shuffle(songs, rng(seed)).slice(0, DAILY_ROUNDS + 1 + SPARES);
+}
+
+// ---------- iTunes previews ----------
+const cache = new Map();
+const wait = ms => new Promise(r => setTimeout(r, ms));
+// Each song is pinned to one iTunes track (chosen and checked offline in tools/resolve.mjs),
+// so the preview is always the original recording, never a remix, cover or same-named song.
+async function fetchTracks(ids) {
+  try {
+    const r = await fetch(`https://itunes.apple.com/lookup?id=${ids.join(",")}&country=US`);
+    const { results = [] } = await r.json();
+    return new Map(results.filter(x => x.previewUrl).map(x => [x.trackId, { preview: x.previewUrl, art: x.artworkUrl100 }]));
+  } catch { return new Map(); }
+}
+// iTunes sometimes answers busy clients with the preview links stripped, so retry
+// a track that comes back empty a few times, backing off each time.
+async function retry(song) {
+  for (const ms of [1500, 4000, 9000]) {
+    await wait(ms);
+    const hit = (await fetchTracks([song.trackId])).get(song.trackId);
+    if (hit) return hit;
+  }
+  return {};
+}
+// One request for many songs (the whole daily deck, or the next stretch of endless).
+function prefetch(list) {
+  const todo = list.filter(s => !cache.has(s.id));
+  if (!todo.length) return;
+  const batch = fetchTracks(todo.map(s => s.trackId));
+  for (const s of todo) cache.set(s.id, batch.then(m => m.get(s.trackId) || retry(s)));
+}
+function lookup(song) {
+  prefetch([song]);
+  return cache.get(song.id);
+}
+
+// ---------- game state ----------
+let state;
+
+function start(mode) {
+  audio.pause();
+  $("m-daily").classList.toggle("on", mode === "daily");
+  $("m-endless").classList.toggle("on", mode === "endless");
+  if (mode === "daily") {
+    const saved = JSON.parse(localStorage.getItem("needledrop-daily") || "null");
+    const deck = dailyDeck();
+    state = { mode, deck, anchor: deck[0], queue: deck.slice(1, DAILY_ROUNDS + 1), spares: deck.slice(DAILY_ROUNDS + 1), placed: [], results: [], lives: Infinity };
+    prefetch(deck);
+    $("sub").textContent = `Daily · ${todayKey()} — ${DAILY_ROUNDS} songs. Place each one where it belongs.`;
+    if (saved && saved.date === todayKey()) { replay(saved); return; }
+  } else {
+    const deck = shuffle(songs);
+    state = { mode, deck, anchor: deck[0], queue: deck.slice(1), spares: [], placed: [], results: [], lives: LIVES };
+    $("sub").textContent = `Endless — keep going until you miss ${LIVES}. Best: ${+localStorage.getItem("needledrop-best") || 0}`;
+  }
+  state.placed = [{ ...state.anchor, res: "anchor" }];
+  state.picks = [];
+  state.played = [];
+  state.last = null;
+  $("end").hidden = true;
+  next();
+}
+
+// Rebuild today's finished board from saved gap picks.
+function replay(saved) {
+  state.placed = [{ ...state.anchor, res: "anchor" }];
+  state.picks = [];
+  state.played = [];
+  const order = saved.played ? saved.played.map(id => songs[id]) : state.queue;
+  saved.picks.forEach((gap, i) => { state.current = order[i]; place(gap, true); });
+  state.current = null;
+  finish();
+}
+
+function next() {
+  state.current = state.queue.shift();
+  if (state.mode === "endless") {
+    if (state.queue.length < 3) state.queue.push(...shuffle(songs).filter(s => !state.placed.some(p => p.id === s.id)));
+    prefetch(state.queue.slice(0, 10));
+  }
+  renderNow();
+  renderTimeline();
+}
+
+// A song whose preview never loads is swapped for a spare instead of being played blind.
+function skipCurrent() {
+  const sub = state.mode === "daily" ? state.spares.shift() : state.queue.shift();
+  if (!sub) return false;
+  state.current = sub;
+  renderNow();
+  return true;
+}
+
+function fits(gap, year) {
+  const p = state.placed;
+  const lo = gap > 0 ? p[gap - 1].year : -Infinity;
+  const hi = gap < p.length ? p[gap].year : Infinity;
+  return lo <= year && year <= hi;
+}
+
+function place(gap, silent) {
+  const s = state.current, ok = fits(gap, s.year);
+  state.picks.push(gap);
+  state.played.push(s.id);
+  state.results.push(ok);
+  if (!ok) state.lives--;
+  let at = state.placed.findIndex(p => p.year > s.year);
+  if (ok) at = gap; else if (at < 0) at = state.placed.length;
+  state.placed.splice(at, 0, { ...s, res: ok ? "good" : "bad", fresh: !silent });
+  state.last = { ...s, ok };
+  if (silent) return;
+  audio.pause();
+  const done = state.mode === "daily" ? state.results.length >= DAILY_ROUNDS : state.lives <= 0;
+  if (done) finish(); else next();
+}
+
+function finish() {
+  state.current = null;
+  renderNow();
+  renderTimeline();
+  const correct = state.results.filter(Boolean).length;
+  const end = $("end");
+  end.hidden = false;
+  if (state.mode === "daily") {
+    localStorage.setItem("needledrop-daily", JSON.stringify({ date: todayKey(), picks: state.picks, played: state.played }));
+    const row = state.results.map(r => r ? "🟩" : "🟥").join("");
+    end.innerHTML = `<div class="big">${correct}/${DAILY_ROUNDS}</div><div class="row">${row}</div>
+      <button id="share">Copy result</button><button class="ghost" id="go-endless">Play endless</button>
+      <p class="sub">New songs tomorrow.</p>`;
+    $("share").onclick = async () => {
+      const text = `Needle Drop · ${todayKey()}\n${row} ${correct}/${DAILY_ROUNDS}\n${location.href.split("#")[0]}`;
+      try { await navigator.clipboard.writeText(text); $("share").textContent = "Copied!"; } catch { prompt("Copy this:", text); }
+    };
+    $("go-endless").onclick = () => start("endless");
+  } else {
+    const best = Math.max(correct, +localStorage.getItem("needledrop-best") || 0);
+    localStorage.setItem("needledrop-best", best);
+    end.innerHTML = `<div class="big">${correct}</div><p class="sub">songs placed correctly · best ${best}</p>
+      <button id="again">Play again</button>`;
+    $("again").onclick = () => start("endless");
+  }
+  end.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+// ---------- rendering ----------
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function renderNow() {
+  const now = $("now"), s = state.current;
+  const correct = state.results.filter(Boolean).length;
+  $("left").textContent = state.mode === "daily"
+    ? `Song ${Math.min(state.results.length + 1, DAILY_ROUNDS)} of ${DAILY_ROUNDS}`
+    : `Lives ${"●".repeat(Math.max(state.lives, 0))}${"○".repeat(LIVES - Math.max(state.lives, 0))}`;
+  $("score").textContent = `${correct} correct`;
+  if (!s) { now.hidden = true; return; }
+  now.hidden = false;
+  now.innerHTML = `<button class="play" id="play" disabled aria-label="Play preview">…</button>
+    <div style="min-width:0;flex:1"><div class="t">Mystery song #${state.results.length + 1}</div><div class="a">${state.last ? `Last one: ${esc(state.last.title)} — ${esc(state.last.artist)} (${state.last.year}) ${state.last.ok ? "✓" : "✗"}` : "Title and artist are revealed once you place it."}</div>
+    <div class="hint" id="hint">Loading preview…</div><div class="bar"><i id="prog"></i></div></div>`;
+  const id = s.id;
+  lookup(s).then(({ preview }) => {
+    if (!state.current || state.current.id !== id) return;
+    const btn = $("play");
+    if (!preview) {
+      if (skipCurrent()) return;
+      $("hint").textContent = "Couldn't load a preview. Go on your gut."; btn.textContent = "–"; return;
+    }
+    audio.src = preview;
+    btn.disabled = false;
+    btn.textContent = "▶";
+    $("hint").textContent = "Tap play, then pick a slot on the timeline.";
+    btn.onclick = () => audio.paused ? audio.play() : audio.pause();
+    audio.play().catch(() => {}); // autoplay when allowed
+  });
+}
+audio.onplay = () => { const b = $("play"); if (b) { b.textContent = "❚❚"; b.classList.add("spin"); } };
+audio.onpause = () => { const b = $("play"); if (b) b.classList.remove("spin"); if (b && !b.disabled) b.textContent = "▶"; };
+audio.ontimeupdate = () => { const p = $("prog"); if (p && audio.duration) p.style.width = `${100 * audio.currentTime / audio.duration}%`; };
+
+function renderTimeline() {
+  const tl = $("tl"), p = state.placed, open = !!state.current;
+  tl.innerHTML = "";
+  const gap = i => {
+    const g = document.createElement("div");
+    g.className = "gap" + (open ? " open" : "");
+    if (open) {
+      const label = i === 0 ? `Before ${p[0].year}` : i === p.length ? `After ${p[p.length - 1].year}` : `Between ${p[i - 1].year} and ${p[i].year}`;
+      const b = document.createElement("button");
+      b.textContent = label;
+      b.onclick = () => place(i);
+      g.append(b);
+    }
+    tl.append(g);
+  };
+  p.forEach((s, i) => {
+    gap(i);
+    const c = document.createElement("div");
+    c.className = `card ${s.res === "anchor" ? "" : s.res}${s.fresh ? " flash" : ""}`;
+    s.fresh = false;
+    c.innerHTML = `<div class="yr">${s.year}</div><img alt=""><div class="meta"><div>${esc(s.title)}</div><div class="a">${esc(s.artist)}</div></div>`;
+    lookup(s).then(({ art }) => { if (art) c.querySelector("img").src = art; });
+    tl.append(c);
+  });
+  gap(p.length);
+}
+
+$("m-daily").onclick = () => start("daily");
+$("m-endless").onclick = () => start("endless");
+start("daily");
+</script>
+</body>
+</html>
