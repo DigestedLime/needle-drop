@@ -1,6 +1,6 @@
 """Write ../songs.js from data/resolved.json: only songs pinned to an iTunes track
 whose earliest original release year matches the listed release year."""
-import json, collections, os
+import json, re, collections, os
 here = os.path.dirname(os.path.abspath(__file__))
 res = json.load(open(os.path.join(here, "data/resolved.json")))
 # When the listed year and the earliest iTunes year disagree, the song is dropped
@@ -36,3 +36,12 @@ lines.append("];")
 open(os.path.join(here, "../songs.js"), "w").write("\n".join(lines) + "\n")
 print(f"{len(keep)} songs kept, {len(res) - len(keep)} dropped (no clean track or year mismatch)")
 print(sorted(collections.Counter(v["year"] // 10 * 10 for v in keep).items()))
+
+# Stamp index.html with a hash of the song list, so browsers fetch the new list
+# after every rebuild instead of a cached old one.
+import hashlib
+songs_js = open(os.path.join(here, "../songs.js"), "rb").read()
+index = os.path.join(here, "../index.html")
+page = open(index).read()
+page = re.sub(r'src="songs\.js(\?v=[0-9a-f]+)?"', f'src="songs.js?v={hashlib.sha1(songs_js).hexdigest()[:10]}"', page)
+open(index, "w").write(page)

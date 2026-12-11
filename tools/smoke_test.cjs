@@ -54,8 +54,12 @@ const playPerfectly = () => {
 
   const played = JSON.parse(localStorage.getItem("${storageKey}")).played;
   start("daily");
-  const replayed = state.placed.filter(p => p.res !== "anchor").map(p => p.id);
+  const replayed = state.placed.filter(p => p.res !== "anchor").map(p => p.trackId);
   check(JSON.stringify(replayed.sort()) === JSON.stringify(played.slice().sort()), "finished daily restores after reload");
+  const old = JSON.parse(localStorage.getItem("${storageKey}"));
+  localStorage.setItem("${storageKey}", JSON.stringify({ ...old, played: [...old.played.slice(1), 123] }));
+  start("daily");
+  check(!!state.current && state.results.length === 0, "a saved day that names a removed song starts fresh");
 
   start("endless");
   let n = 0;

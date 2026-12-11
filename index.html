@@ -79,12 +79,13 @@
   <footer>Rock &amp; indie from the 1950s to now. Song previews courtesy of Apple Music / iTunes.</footer>
 </main>
 <audio id="audio" preload="auto"></audio>
-<script src="songs.js"></script>
+<script src="songs.js?v=ae9b4c68f7"></script>
 <script>
 const DAILY_ROUNDS = 8, LIVES = 3;
 const $ = id => document.getElementById(id);
 const audio = $("audio");
 const songs = SONGS.map(([title, artist, year, trackId], id) => ({ id, title, artist, year, trackId }));
+const byTrack = new Map(songs.map(s => [s.trackId, s]));
 
 // ---------- seeded randomness ----------
 function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -145,7 +146,8 @@ function start(mode) {
     state = { mode, deck, anchor: deck[0], queue: deck.slice(1, DAILY_ROUNDS + 1), spares: deck.slice(DAILY_ROUNDS + 1), placed: [], results: [], lives: Infinity };
     prefetch(deck);
     $("sub").textContent = `Daily · ${todayKey()} — ${DAILY_ROUNDS} songs. Place each one where it belongs.`;
-    if (saved && saved.date === todayKey()) { replay(saved); return; }
+    const usable = saved && saved.date === todayKey() && byTrack.has(saved.anchor) && saved.played.every(t => byTrack.has(t));
+    if (usable) { replay(saved); return; }
   } else {
     const deck = shuffle(songs);
     state = { mode, deck, anchor: deck[0], queue: deck.slice(1), spares: [], placed: [], results: [], lives: LIVES };
@@ -161,10 +163,11 @@ function start(mode) {
 
 // Rebuild today's finished board from saved gap picks.
 function replay(saved) {
+  state.anchor = byTrack.get(saved.anchor);
   state.placed = [{ ...state.anchor, res: "anchor" }];
   state.picks = [];
   state.played = [];
-  const order = saved.played ? saved.played.map(id => songs[id]) : state.queue;
+  const order = saved.played.map(t => byTrack.get(t));
   saved.picks.forEach((gap, i) => { state.current = order[i]; place(gap, true); });
   state.current = null;
   finish();
@@ -199,7 +202,7 @@ function fits(gap, year) {
 function place(gap, silent) {
   const s = state.current, ok = fits(gap, s.year);
   state.picks.push(gap);
-  state.played.push(s.id);
+  state.played.push(s.trackId);
   state.results.push(ok);
   if (!ok) state.lives--;
   let at = state.placed.findIndex(p => p.year > s.year);
@@ -220,7 +223,7 @@ function finish() {
   const end = $("end");
   end.hidden = false;
   if (state.mode === "daily") {
-    localStorage.setItem("needledrop-daily", JSON.stringify({ date: todayKey(), picks: state.picks, played: state.played }));
+    localStorage.setItem("needledrop-daily", JSON.stringify({ date: todayKey(), anchor: state.anchor.trackId, picks: state.picks, played: state.played }));
     const row = state.results.map(r => r ? "🟩" : "🟥").join("");
     end.innerHTML = `<div class="big">${correct}/${DAILY_ROUNDS}</div><div class="row">${row}</div>
       <button id="share">Copy result</button><button class="ghost" id="go-endless">Play endless</button>
